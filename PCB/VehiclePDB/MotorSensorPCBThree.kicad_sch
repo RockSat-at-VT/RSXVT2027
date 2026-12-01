@@ -5,13 +5,12 @@
 	(uuid "4ce69d9b-99d5-46e6-83ef-ee031723c8a7")
 	(paper "A4")
 	(lib_symbols
-		(symbol "Device:C_Small"
+		(symbol "Device:C"
 			(pin_numbers
 				(hide yes)
 			)
 			(pin_names
 				(offset 0.254)
-				(hide yes)
 			)
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -19,7 +18,7 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "C"
-				(at 0.254 1.778 0)
+				(at 0.635 2.54 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -29,8 +28,8 @@
 					(justify left)
 				)
 			)
-			(property "Value" "C_Small"
-				(at 0.254 -2.032 0)
+			(property "Value" "C"
+				(at 0.635 -2.54 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -41,7 +40,7 @@
 				)
 			)
 			(property "Footprint" ""
-				(at 0 0 0)
+				(at 0.9652 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -62,8 +61,8 @@
 					)
 				)
 			)
-			(property "Description" "Unpolarized capacitor, small symbol"
-				(at 0 -10.16 0)
+			(property "Description" "Unpolarized capacitor"
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -73,7 +72,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "capacitor cap"
+			(property "ki_keywords" "cap capacitor"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -95,13 +94,13 @@
 					)
 				)
 			)
-			(symbol "C_Small_0_1"
+			(symbol "C_0_1"
 				(polyline
 					(pts
-						(xy -1.524 0.508) (xy 1.524 0.508)
+						(xy -2.032 0.762) (xy 2.032 0.762)
 					)
 					(stroke
-						(width 0.3048)
+						(width 0.508)
 						(type default)
 					)
 					(fill
@@ -110,10 +109,10 @@
 				)
 				(polyline
 					(pts
-						(xy -1.524 -0.508) (xy 1.524 -0.508)
+						(xy -2.032 -0.762) (xy 2.032 -0.762)
 					)
 					(stroke
-						(width 0.3048)
+						(width 0.508)
 						(type default)
 					)
 					(fill
@@ -121,10 +120,10 @@
 					)
 				)
 			)
-			(symbol "C_Small_1_1"
+			(symbol "C_1_1"
 				(pin passive line
-					(at 0 2.54 270)
-					(length 2.032)
+					(at 0 3.81 270)
+					(length 2.794)
 					(name ""
 						(effects
 							(font
@@ -141,8 +140,8 @@
 					)
 				)
 				(pin passive line
-					(at 0 -2.54 90)
-					(length 2.032)
+					(at 0 -3.81 90)
+					(length 2.794)
 					(name ""
 						(effects
 							(font
@@ -499,22 +498,34 @@
 		)
 	)
 	(junction
-		(at 97.79 118.11)
+		(at 121.92 118.11)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "28bce280-8d6a-4f7d-bb5a-7b8b060fb0c8")
+		(uuid "20e70f33-d169-4f52-bef8-479dbeaaeab1")
 	)
 	(junction
-		(at 97.79 82.55)
+		(at 121.92 82.55)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "3cbf58cd-71d4-4e23-851e-040b363d29aa")
+		(uuid "291327aa-dbee-4deb-af9e-dff0b70c7119")
+	)
+	(junction
+		(at 121.92 45.72)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3e808123-62fb-46fe-8c73-81873b91eb1d")
+	)
+	(junction
+		(at 100.33 140.97)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5af18699-3026-4508-906b-bc960d6d799a")
 	)
 	(junction
 		(at 109.22 45.72)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "4c638645-148f-4a57-b7c0-640e448f7681")
+		(uuid "5b10983f-66c6-4cd4-abc9-7303498398da")
 	)
 	(junction
 		(at 109.22 55.88)
@@ -523,16 +534,16 @@
 		(uuid "67a05900-c350-415d-b8ef-1fdb2c702879")
 	)
 	(junction
-		(at 109.22 118.11)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "6f8ee78d-a90e-4b59-9775-223cf6c3dd8e")
-	)
-	(junction
 		(at 97.79 140.97)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "78448573-22f1-4526-9558-b065b2ed14e1")
+	)
+	(junction
+		(at 100.33 105.41)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "878fb48f-a28b-4e35-8846-316aac2bbc71")
 	)
 	(junction
 		(at 97.79 68.58)
@@ -541,16 +552,16 @@
 		(uuid "b3a2daee-1a2a-4532-a506-507af3c8b6a2")
 	)
 	(junction
-		(at 109.22 82.55)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c7479c77-5755-4d92-bc43-b4b1bfcc7882")
-	)
-	(junction
 		(at 97.79 105.41)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c85ee6e9-7517-4baa-a7c3-5807735e5409")
+	)
+	(junction
+		(at 109.22 118.11)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "de5f0e1a-cf2b-401e-964b-f85e39c4a40a")
 	)
 	(junction
 		(at 109.22 128.27)
@@ -559,16 +570,22 @@
 		(uuid "deabf622-9531-4435-9380-6bbe97352982")
 	)
 	(junction
-		(at 97.79 45.72)
+		(at 109.22 82.55)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "ea9ebb8b-3cb4-42ef-bb6d-70c76b337010")
+		(uuid "e5b2496e-a481-4ede-b576-a9a272b3d892")
 	)
 	(junction
 		(at 109.22 92.71)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "fae124ae-b76c-4cbe-a8e3-5725004bd5c5")
+	)
+	(junction
+		(at 100.33 68.58)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ffd2aa79-09d2-4614-bb57-cf88ae51cb1f")
 	)
 	(no_connect
 		(at 107.95 97.79)
@@ -594,13 +611,33 @@
 	)
 	(wire
 		(pts
-			(xy 92.71 133.35) (xy 92.71 140.97)
+			(xy 121.92 140.97) (xy 121.92 118.11)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "0deeb309-0cff-46fa-9543-85e9d8291c69")
+		(uuid "0e5af7c5-4043-4446-b221-a72d7727b43d")
+	)
+	(wire
+		(pts
+			(xy 100.33 105.41) (xy 109.22 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "119dc80e-b2ce-461a-a6ef-6edc52fac0e0")
+	)
+	(wire
+		(pts
+			(xy 121.92 68.58) (xy 121.92 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1660082a-2c2d-47dc-a0c9-d27eb47320e1")
 	)
 	(wire
 		(pts
@@ -614,16 +651,6 @@
 	)
 	(wire
 		(pts
-			(xy 92.71 55.88) (xy 92.71 45.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2ac8c81b-8830-4bcd-a633-7f4212fe99d1")
-	)
-	(wire
-		(pts
 			(xy 97.79 140.97) (xy 97.79 148.59)
 		)
 		(stroke
@@ -634,23 +661,13 @@
 	)
 	(wire
 		(pts
-			(xy 92.71 140.97) (xy 97.79 140.97)
+			(xy 100.33 68.58) (xy 109.22 68.58)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "2b708ba7-0a67-4139-a805-b95e165d93a9")
-	)
-	(wire
-		(pts
-			(xy 92.71 128.27) (xy 92.71 118.11)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2d0b91e8-8290-4833-afb2-83f3c9682ce8")
+		(uuid "2c8e8ee3-40ef-40a9-8ec5-526688db21bf")
 	)
 	(wire
 		(pts
@@ -674,6 +691,16 @@
 	)
 	(wire
 		(pts
+			(xy 100.33 140.97) (xy 109.22 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "44258ca9-a4dc-463a-8631-38eef813060d")
+	)
+	(wire
+		(pts
 			(xy 97.79 45.72) (xy 97.79 48.26)
 		)
 		(stroke
@@ -694,17 +721,7 @@
 	)
 	(wire
 		(pts
-			(xy 92.71 68.58) (xy 97.79 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5866fb28-3de5-4925-941a-539a9a6489da")
-	)
-	(wire
-		(pts
-			(xy 118.11 118.11) (xy 109.22 118.11)
+			(xy 125.73 118.11) (xy 109.22 118.11)
 		)
 		(stroke
 			(width 0)
@@ -734,6 +751,16 @@
 	)
 	(wire
 		(pts
+			(xy 116.84 68.58) (xy 121.92 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "701bb191-9a01-4087-89a7-f7558f9ff9c9")
+	)
+	(wire
+		(pts
 			(xy 109.22 45.72) (xy 109.22 48.26)
 		)
 		(stroke
@@ -754,16 +781,6 @@
 	)
 	(wire
 		(pts
-			(xy 92.71 82.55) (xy 97.79 82.55)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7babd91d-9b27-4f18-b303-66c287cc87c9")
-	)
-	(wire
-		(pts
 			(xy 109.22 53.34) (xy 109.22 55.88)
 		)
 		(stroke
@@ -774,16 +791,6 @@
 	)
 	(wire
 		(pts
-			(xy 92.71 92.71) (xy 92.71 82.55)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "84f19687-85f4-4509-8e45-beae6eb72545")
-	)
-	(wire
-		(pts
 			(xy 97.79 105.41) (xy 100.33 105.41)
 		)
 		(stroke
@@ -791,26 +798,6 @@
 			(type default)
 		)
 		(uuid "85edd8c5-e51c-47e8-b1cc-8e9f4771e292")
-	)
-	(wire
-		(pts
-			(xy 92.71 60.96) (xy 92.71 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "91f31075-122d-4c35-9309-24dac050985b")
-	)
-	(wire
-		(pts
-			(xy 92.71 118.11) (xy 97.79 118.11)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "92332663-a8f5-45ea-8799-c8823d8695bc")
 	)
 	(wire
 		(pts
@@ -834,7 +821,7 @@
 	)
 	(wire
 		(pts
-			(xy 118.11 45.72) (xy 109.22 45.72)
+			(xy 125.73 45.72) (xy 109.22 45.72)
 		)
 		(stroke
 			(width 0)
@@ -861,26 +848,6 @@
 			(type default)
 		)
 		(uuid "aa7679b7-3368-4985-9351-1075bf0b8f29")
-	)
-	(wire
-		(pts
-			(xy 92.71 97.79) (xy 92.71 105.41)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "af134bc1-6a5a-4510-af64-43ada3b6d430")
-	)
-	(wire
-		(pts
-			(xy 92.71 105.41) (xy 97.79 105.41)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b128a2ea-2e5e-4b51-aaf9-d78ff55c3b67")
 	)
 	(wire
 		(pts
@@ -914,6 +881,26 @@
 	)
 	(wire
 		(pts
+			(xy 116.84 140.97) (xy 121.92 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cb3b463f-c00a-4902-851f-55ea73684d8b")
+	)
+	(wire
+		(pts
+			(xy 116.84 105.41) (xy 121.92 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d22227da-cac2-4c32-8c32-db4566623f21")
+	)
+	(wire
+		(pts
 			(xy 109.22 45.72) (xy 97.79 45.72)
 		)
 		(stroke
@@ -934,16 +921,6 @@
 	)
 	(wire
 		(pts
-			(xy 92.71 45.72) (xy 97.79 45.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dc7af6ab-c668-49df-a3d6-af086a498af3")
-	)
-	(wire
-		(pts
 			(xy 109.22 92.71) (xy 115.57 92.71)
 		)
 		(stroke
@@ -954,7 +931,7 @@
 	)
 	(wire
 		(pts
-			(xy 118.11 82.55) (xy 109.22 82.55)
+			(xy 125.73 82.55) (xy 109.22 82.55)
 		)
 		(stroke
 			(width 0)
@@ -994,6 +971,16 @@
 	)
 	(wire
 		(pts
+			(xy 121.92 105.41) (xy 121.92 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fde6c6ed-35aa-41db-959c-fc13274e2b84")
+	)
+	(wire
+		(pts
 			(xy 97.79 113.03) (xy 100.33 113.03)
 		)
 		(stroke
@@ -1004,7 +991,7 @@
 	)
 	(hierarchical_label "Vin"
 		(shape input)
-		(at 118.11 118.11 0)
+		(at 125.73 118.11 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1015,7 +1002,7 @@
 	)
 	(hierarchical_label "Vin"
 		(shape input)
-		(at 118.11 45.72 0)
+		(at 125.73 45.72 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1037,7 +1024,7 @@
 	)
 	(hierarchical_label "Vin"
 		(shape input)
-		(at 118.11 82.55 0)
+		(at 125.73 82.55 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1111,9 +1098,10 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
+		(fields_autoplaced yes)
 		(uuid "093437b4-3b1b-412f-8fc9-7485c671d3f2")
-		(property "Reference" "U34"
-			(at 102.108 86.36 0)
+		(property "Reference" "U31"
+			(at 93.98 93.9799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1125,7 +1113,6 @@
 		)
 		(property "Value" "TMAG5110C2xxDBV"
 			(at 93.98 96.5199 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1172,32 +1159,38 @@
 			)
 		)
 		(pin "4"
-			(uuid "8043c564-5bc0-439f-8e38-f930b0525f3a")
+			(uuid "b28ec12e-6418-4c45-aa5f-56b1e541a2e3")
 		)
 		(pin "5"
-			(uuid "a6126215-7725-46c8-8236-7ce02138ff7f")
+			(uuid "a2c921c5-f2da-4272-9854-ef9cdb7e89d5")
 		)
 		(pin "2"
-			(uuid "0109788e-d710-4653-a8ef-5f7969b47338")
+			(uuid "17af64d7-308f-4f75-b7f2-e81635d6a41c")
 		)
 		(pin "1"
-			(uuid "2b23db8d-812c-4dff-a1ed-3728d3f60cff")
+			(uuid "3204c7cb-8819-4d8b-8c5a-dc667b1420d1")
 		)
 		(pin "3"
-			(uuid "0c730036-1e0c-4706-a288-0b7b6140f8d4")
+			(uuid "40d78ff0-79e4-4602-ac96-9b9c776a9c73")
 		)
 		(instances
-			(project "VehiclePDB"
-				(path "/dfc858cb-5f69-4281-acb2-fd40934e1f2d/446225b8-2733-4c61-b220-755fd225df2b/5ce8986e-11d6-48fc-8cfe-727ff5ce9b7c"
-					(reference "U34")
+			(project "PCB Designs"
+				(path "/a63101c2-33fd-4fde-b0aa-80ff4ff71b25/b2f3ff71-3e5c-4ed9-a07e-905ce683306c/9c20296c-172a-4fb1-ae2d-54218a222870/446225b8-2733-4c61-b220-755fd225df2b/dd54b486-d1a7-4661-a7ba-c76c0a02d576"
+					(reference "U31")
+					(unit 1)
+				)
+			)
+			(project "VehiclePowerPCB"
+				(path "/dfc858cb-5f69-4281-acb2-fd40934e1f2d/446225b8-2733-4c61-b220-755fd225df2b/dd54b486-d1a7-4661-a7ba-c76c0a02d576"
+					(reference "U31")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Small")
-		(at 92.71 58.42 0)
+		(lib_id "Device:C")
+		(at 113.03 105.41 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1205,31 +1198,30 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "33b247ce-0703-46ea-8e0e-fc11f609d95a")
-		(property "Reference" "C71"
-			(at 90.17 57.1499 0)
+		(fields_autoplaced yes)
+		(uuid "1ac5a775-001c-49e9-862a-34208d4ec260")
+		(property "Reference" "C59"
+			(at 113.03 97.79 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
 		(property "Value" "10n"
-			(at 90.17 59.6899 0)
+			(at 113.03 100.33 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 92.71 58.42 0)
+		(property "Footprint" ""
+			(at 116.84 104.4448 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1240,7 +1232,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 92.71 58.42 0)
+			(at 113.03 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1250,8 +1242,8 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 92.71 68.58 0)
+		(property "Description" "Unpolarized capacitor"
+			(at 113.03 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1262,15 +1254,95 @@
 			)
 		)
 		(pin "2"
-			(uuid "fa82d9cf-6106-40df-9ebd-5c0a6ebc7a49")
+			(uuid "4957d182-4c7c-4208-b39c-1997b49520c9")
 		)
 		(pin "1"
-			(uuid "ad09d3fb-adbb-480d-883f-2f6c60c37221")
+			(uuid "3db92815-19da-4ecf-acb9-2585dfe78a6f")
 		)
 		(instances
-			(project "VehiclePDB"
-				(path "/dfc858cb-5f69-4281-acb2-fd40934e1f2d/446225b8-2733-4c61-b220-755fd225df2b/5ce8986e-11d6-48fc-8cfe-727ff5ce9b7c"
-					(reference "C71")
+			(project "VehiclePowerPCB"
+				(path "/dfc858cb-5f69-4281-acb2-fd40934e1f2d/446225b8-2733-4c61-b220-755fd225df2b/dd54b486-d1a7-4661-a7ba-c76c0a02d576"
+					(reference "C59")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 113.03 68.58 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1bdd58f3-7b65-42c8-91b3-22a0040ad24d")
+		(property "Reference" "C60"
+			(at 113.03 60.96 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10n"
+			(at 113.03 63.5 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 116.84 67.6148 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 113.03 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 113.03 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "29502f05-ad07-4b96-9b2d-ee0a7ff7c9b1")
+		)
+		(pin "1"
+			(uuid "1514e108-2e3a-4f3c-b02d-20f9de8ec6c6")
+		)
+		(instances
+			(project "VehiclePowerPCB"
+				(path "/dfc858cb-5f69-4281-acb2-fd40934e1f2d/446225b8-2733-4c61-b220-755fd225df2b/dd54b486-d1a7-4661-a7ba-c76c0a02d576"
+					(reference "C60")
 					(unit 1)
 				)
 			)
@@ -1288,7 +1360,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "545f0e16-8006-4ab5-a458-93a24898b4e0")
-		(property "Reference" "R67"
+		(property "Reference" "R63"
 			(at 111.76 121.9199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1344,15 +1416,21 @@
 			)
 		)
 		(pin "2"
-			(uuid "3e73cae5-f2a9-4311-a636-2c676b39ef08")
+			(uuid "87aa5656-6aa8-4d5c-a9de-6dd8003cb7bb")
 		)
 		(pin "1"
-			(uuid "516d7f0a-48e0-4937-94ed-cc763028144d")
+			(uuid "12d5ccfe-ae3e-49c2-a1a0-1f9ae60a1f95")
 		)
 		(instances
-			(project "VehiclePDB"
-				(path "/dfc858cb-5f69-4281-acb2-fd40934e1f2d/446225b8-2733-4c61-b220-755fd225df2b/5ce8986e-11d6-48fc-8cfe-727ff5ce9b7c"
-					(reference "R67")
+			(project "PCB Designs"
+				(path "/a63101c2-33fd-4fde-b0aa-80ff4ff71b25/b2f3ff71-3e5c-4ed9-a07e-905ce683306c/9c20296c-172a-4fb1-ae2d-54218a222870/446225b8-2733-4c61-b220-755fd225df2b/dd54b486-d1a7-4661-a7ba-c76c0a02d576"
+					(reference "R63")
+					(unit 1)
+				)
+			)
+			(project "VehiclePowerPCB"
+				(path "/dfc858cb-5f69-4281-acb2-fd40934e1f2d/446225b8-2733-4c61-b220-755fd225df2b/dd54b486-d1a7-4661-a7ba-c76c0a02d576"
+					(reference "R63")
 					(unit 1)
 				)
 			)
@@ -1370,7 +1448,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "56e2fd35-c6a7-4366-a647-5975f17e5c3f")
-		(property "Reference" "R65"
+		(property "Reference" "R61"
 			(at 111.76 49.5299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1426,96 +1504,21 @@
 			)
 		)
 		(pin "2"
-			(uuid "c88d2367-39c9-400d-b6f6-9fb0f9661d70")
+			(uuid "8575282d-e235-4f82-9db8-ab35882247b4")
 		)
 		(pin "1"
-			(uuid "9ae4164a-8e67-4ab2-b366-f609774bdae6")
+			(uuid "53d651d7-34ea-4536-9f7d-c7d8cef8a03a")
 		)
 		(instances
-			(project "VehiclePDB"
-				(path "/dfc858cb-5f69-4281-acb2-fd40934e1f2d/446225b8-2733-4c61-b220-755fd225df2b/5ce8986e-11d6-48fc-8cfe-727ff5ce9b7c"
-					(reference "R65")
+			(project "PCB Designs"
+				(path "/a63101c2-33fd-4fde-b0aa-80ff4ff71b25/b2f3ff71-3e5c-4ed9-a07e-905ce683306c/9c20296c-172a-4fb1-ae2d-54218a222870/446225b8-2733-4c61-b220-755fd225df2b/dd54b486-d1a7-4661-a7ba-c76c0a02d576"
+					(reference "R61")
 					(unit 1)
 				)
 			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Small")
-		(at 92.71 130.81 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "b60d5cd7-158a-4756-90c7-215fd4172db7")
-		(property "Reference" "C73"
-			(at 90.17 129.5399 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "10n"
-			(at 90.17 132.0799 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 92.71 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 92.71 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 92.71 140.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "1b42e527-ed5c-4a93-9ad4-03125698a158")
-		)
-		(pin "1"
-			(uuid "964603e5-797b-4c64-bd39-3843207f146e")
-		)
-		(instances
-			(project "VehiclePDB"
-				(path "/dfc858cb-5f69-4281-acb2-fd40934e1f2d/446225b8-2733-4c61-b220-755fd225df2b/5ce8986e-11d6-48fc-8cfe-727ff5ce9b7c"
-					(reference "C73")
+			(project "VehiclePowerPCB"
+				(path "/dfc858cb-5f69-4281-acb2-fd40934e1f2d/446225b8-2733-4c61-b220-755fd225df2b/dd54b486-d1a7-4661-a7ba-c76c0a02d576"
+					(reference "R61")
 					(unit 1)
 				)
 			)
@@ -1531,9 +1534,10 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
+		(fields_autoplaced yes)
 		(uuid "c232653b-46d7-4346-856c-01f925e7f02e")
-		(property "Reference" "U35"
-			(at 102.362 121.92 0)
+		(property "Reference" "U32"
+			(at 93.98 129.5399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1545,7 +1549,6 @@
 		)
 		(property "Value" "TMAG5110C2xxDBV"
 			(at 93.98 132.0799 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1592,32 +1595,38 @@
 			)
 		)
 		(pin "4"
-			(uuid "dc1527c6-3bbf-4b19-a495-8308882d746d")
+			(uuid "f98df848-6665-4bb9-b883-187d8096285f")
 		)
 		(pin "5"
-			(uuid "a12cdeab-9102-4153-be6a-6def51cac256")
+			(uuid "ef8bf9e0-115d-4a5e-aad8-adc02762d654")
 		)
 		(pin "2"
-			(uuid "db8675af-4c78-44a3-ab94-dcc5c66f5243")
+			(uuid "07485e57-14e1-415b-99e0-881068fbe6b0")
 		)
 		(pin "1"
-			(uuid "4cec0c2e-235a-4c1c-902b-5e3a64d9c901")
+			(uuid "a46d4514-b52f-4aa1-8f45-9560e92b079b")
 		)
 		(pin "3"
-			(uuid "a88a050d-923e-4251-a235-68bea5ff5e9e")
+			(uuid "26aed006-34a3-4261-ad04-9688cdaad803")
 		)
 		(instances
-			(project "VehiclePDB"
-				(path "/dfc858cb-5f69-4281-acb2-fd40934e1f2d/446225b8-2733-4c61-b220-755fd225df2b/5ce8986e-11d6-48fc-8cfe-727ff5ce9b7c"
-					(reference "U35")
+			(project "PCB Designs"
+				(path "/a63101c2-33fd-4fde-b0aa-80ff4ff71b25/b2f3ff71-3e5c-4ed9-a07e-905ce683306c/9c20296c-172a-4fb1-ae2d-54218a222870/446225b8-2733-4c61-b220-755fd225df2b/dd54b486-d1a7-4661-a7ba-c76c0a02d576"
+					(reference "U32")
+					(unit 1)
+				)
+			)
+			(project "VehiclePowerPCB"
+				(path "/dfc858cb-5f69-4281-acb2-fd40934e1f2d/446225b8-2733-4c61-b220-755fd225df2b/dd54b486-d1a7-4661-a7ba-c76c0a02d576"
+					(reference "U32")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Small")
-		(at 92.71 95.25 0)
+		(lib_id "Device:C")
+		(at 113.03 140.97 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1625,31 +1634,30 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "c604427c-f8dc-460b-8cb7-53a93cbf0951")
-		(property "Reference" "C72"
-			(at 90.17 93.9799 0)
+		(fields_autoplaced yes)
+		(uuid "c91b68a3-a69a-46fd-9a59-4a707ef66912")
+		(property "Reference" "C58"
+			(at 113.03 133.35 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
 		(property "Value" "10n"
-			(at 90.17 96.5199 0)
+			(at 113.03 135.89 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 92.71 95.25 0)
+		(property "Footprint" ""
+			(at 116.84 140.0048 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1660,7 +1668,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 92.71 95.25 0)
+			(at 113.03 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1670,8 +1678,8 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 92.71 105.41 0)
+		(property "Description" "Unpolarized capacitor"
+			(at 113.03 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1682,15 +1690,15 @@
 			)
 		)
 		(pin "2"
-			(uuid "af1794bd-df7f-44bf-b938-ea02f8576550")
+			(uuid "f0d1caaf-5107-4cd6-9616-792a8fc8ce0e")
 		)
 		(pin "1"
-			(uuid "0ed1de2e-99b1-4bda-9a00-202ad027087e")
+			(uuid "17ff5cee-c835-4df5-82f9-83e97db698a3")
 		)
 		(instances
-			(project "VehiclePDB"
-				(path "/dfc858cb-5f69-4281-acb2-fd40934e1f2d/446225b8-2733-4c61-b220-755fd225df2b/5ce8986e-11d6-48fc-8cfe-727ff5ce9b7c"
-					(reference "C72")
+			(project "VehiclePowerPCB"
+				(path "/dfc858cb-5f69-4281-acb2-fd40934e1f2d/446225b8-2733-4c61-b220-755fd225df2b/dd54b486-d1a7-4661-a7ba-c76c0a02d576"
+					(reference "C58")
 					(unit 1)
 				)
 			)
@@ -1708,7 +1716,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ddbd5d58-fba6-4b43-b18a-a82cc23def69")
-		(property "Reference" "R66"
+		(property "Reference" "R62"
 			(at 111.76 86.3599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1764,15 +1772,21 @@
 			)
 		)
 		(pin "2"
-			(uuid "311c76db-eaa1-478c-afe2-267643e52e72")
+			(uuid "b21a000a-6d90-4ff5-820d-716efe389158")
 		)
 		(pin "1"
-			(uuid "e6ac25b9-466d-426f-a803-ea096aff7747")
+			(uuid "11db8c46-72e5-4b22-8881-5fbe13696722")
 		)
 		(instances
-			(project "VehiclePDB"
-				(path "/dfc858cb-5f69-4281-acb2-fd40934e1f2d/446225b8-2733-4c61-b220-755fd225df2b/5ce8986e-11d6-48fc-8cfe-727ff5ce9b7c"
-					(reference "R66")
+			(project "PCB Designs"
+				(path "/a63101c2-33fd-4fde-b0aa-80ff4ff71b25/b2f3ff71-3e5c-4ed9-a07e-905ce683306c/9c20296c-172a-4fb1-ae2d-54218a222870/446225b8-2733-4c61-b220-755fd225df2b/dd54b486-d1a7-4661-a7ba-c76c0a02d576"
+					(reference "R62")
+					(unit 1)
+				)
+			)
+			(project "VehiclePowerPCB"
+				(path "/dfc858cb-5f69-4281-acb2-fd40934e1f2d/446225b8-2733-4c61-b220-755fd225df2b/dd54b486-d1a7-4661-a7ba-c76c0a02d576"
+					(reference "R62")
 					(unit 1)
 				)
 			)
@@ -1788,9 +1802,10 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
+		(fields_autoplaced yes)
 		(uuid "eb1036d3-c028-46eb-95fd-e85004a23459")
-		(property "Reference" "U33"
-			(at 102.108 49.276 0)
+		(property "Reference" "U30"
+			(at 93.98 57.1499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1802,7 +1817,6 @@
 		)
 		(property "Value" "TMAG5110C2xxDBV"
 			(at 93.98 59.6899 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1849,24 +1863,30 @@
 			)
 		)
 		(pin "4"
-			(uuid "055285ba-f871-4662-a5fd-9f2061d48711")
+			(uuid "143c7369-9c66-41ff-9fa0-e38cd74a297d")
 		)
 		(pin "5"
-			(uuid "b849d2fc-007a-4997-9285-1e1052f649d6")
+			(uuid "e2c4a1fe-97b6-4f1a-abd7-0b61cb243870")
 		)
 		(pin "2"
-			(uuid "ef4cb461-6080-493b-9ea5-9163764d5eb9")
+			(uuid "bc5c9d06-837d-4505-aa46-23f2f60eef90")
 		)
 		(pin "1"
-			(uuid "58f141a2-7554-4633-a6bb-3823780767d8")
+			(uuid "95deb080-1eed-4f1f-a6fc-ad95984ff09f")
 		)
 		(pin "3"
-			(uuid "3996bff3-44d2-406a-b9c0-05aae9592290")
+			(uuid "32051d21-1ee5-4037-acec-4402ff033cd7")
 		)
 		(instances
-			(project "VehiclePDB"
-				(path "/dfc858cb-5f69-4281-acb2-fd40934e1f2d/446225b8-2733-4c61-b220-755fd225df2b/5ce8986e-11d6-48fc-8cfe-727ff5ce9b7c"
-					(reference "U33")
+			(project "PCB Designs"
+				(path "/a63101c2-33fd-4fde-b0aa-80ff4ff71b25/b2f3ff71-3e5c-4ed9-a07e-905ce683306c/9c20296c-172a-4fb1-ae2d-54218a222870/446225b8-2733-4c61-b220-755fd225df2b/dd54b486-d1a7-4661-a7ba-c76c0a02d576"
+					(reference "U30")
+					(unit 1)
+				)
+			)
+			(project "VehiclePowerPCB"
+				(path "/dfc858cb-5f69-4281-acb2-fd40934e1f2d/446225b8-2733-4c61-b220-755fd225df2b/dd54b486-d1a7-4661-a7ba-c76c0a02d576"
+					(reference "U30")
 					(unit 1)
 				)
 			)
