@@ -25,3 +25,24 @@ fp-info-cache
 *.autosave
 *.history
 *.gitignore
+
+# STM32 generated build artifacts
+build/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+build.ninja
+.ninja_deps
+.ninja_log
+
+# Compiled firmware
+*.elf
+*.hex
+*.map
+*.o
+*.d
+
+# Local configuration
+CMakeUserPresets.json
+.vscode/settings.json
