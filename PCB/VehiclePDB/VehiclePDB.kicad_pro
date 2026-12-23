@@ -930,7 +930,7 @@
       "netlist": "",
       "plot": "",
       "specctra_dsn": "",
-      "step": "",
+      "step": "VehiclePDB.step",
       "vrml": ""
     },
     "page_layout_descr_file": ""
