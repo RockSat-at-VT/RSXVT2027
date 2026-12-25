@@ -49,24 +49,29 @@ target_link_directories(${CMAKE_PROJECT_NAME} PRIVATE
 )
 
 #new addtions
+# app and drivers live under Software/ but cli.py still builds from Electrical/config
+set(SW_ROOT "${CMAKE_CURRENT_SOURCE_DIR}/../../../../Software")
+
 file(GLOB_RECURSE BUSTEST_SOURCES CONFIGURE_DEPENDS
-    "${CMAKE_CURRENT_SOURCE_DIR}/../../../bus-test/src/*.c"
-    "${CMAKE_CURRENT_SOURCE_DIR}/../../../bus-test/src/*.cpp"
+    "${SW_ROOT}/bus-test/src/*.c"
 )
 
-file(GLOB_RECURSE COMMON_SOURCES CONFIGURE_DEPENDS
-    "${CMAKE_CURRENT_SOURCE_DIR}/../../../common/src/*.c"
-    "${CMAKE_CURRENT_SOURCE_DIR}/../../../common/src/*.cpp"
+file(GLOB_RECURSE DRIVER_SOURCES CONFIGURE_DEPENDS
+    "${SW_ROOT}/common/drivers/i2c/src/*.c"
+    "${SW_ROOT}/common/drivers/spi/src/*.c"
+    "${SW_ROOT}/common/drivers/bmi323/src/*.c"
 )
 
 target_sources(${CMAKE_PROJECT_NAME} PRIVATE
     ${BUSTEST_SOURCES}
-    ${COMMON_SOURCES}
+    ${DRIVER_SOURCES}
 )
 
 target_include_directories(${CMAKE_PROJECT_NAME} PRIVATE
-    "${CMAKE_CURRENT_SOURCE_DIR}/../../../bus-test/include"
-    "${CMAKE_CURRENT_SOURCE_DIR}/../../../common/include"
+    "${SW_ROOT}/bus-test/include"
+    "${SW_ROOT}/common/drivers/i2c/include"
+    "${SW_ROOT}/common/drivers/spi/include"
+    "${SW_ROOT}/common/drivers/bmi323/include"
 )
 #end of new addtions
 

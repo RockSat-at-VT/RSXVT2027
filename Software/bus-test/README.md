@@ -2,7 +2,19 @@
 
 Test firmware for issue #33 (I2C & SPI Drivers). It runs I2C and SPI checks against the BMI323 IMU (the part in `PCB/Workshops/sharedLib`) and reports PASS or FAIL over the ST-LINK virtual COM port. It also has a generic I2C ID table, so you can add each part once the inventory is confirmed.
 
-The pin setup comes from the CubeMX config in `config/NUCLEO-H533RE/bus-test` (copied from `test1`), so `cli.py` finds it like any other target.
+## Where things live
+
+| what | path |
+|---|---|
+| test app (menu, tests, config) | `Software/bus-test/` |
+| I2C driver (`bt_i2c`) | `Software/common/drivers/i2c/` |
+| SPI driver (`bt_spi`) | `Software/common/drivers/spi/` |
+| BMI323 driver | `Software/common/drivers/bmi323/` |
+| CubeMX build config | `Electrical/config/NUCLEO-H533RE/bus-test/` |
+
+The build config stays under `Electrical/config` for now, because that's the only place `cli.py` looks for targets. Its CMakeLists pulls the sources from `Software/`. When `cli.py` moves over to `Software/config`, this folder can move with it.
+
+The drivers include `bt_config.h` from the app for pins and timeouts, so a new app that uses them needs its own `bt_config.h`.
 
 ## Build and flash
 
@@ -36,9 +48,9 @@ To make the SPI suite run at boot, add `BT_BOOT_SPI=1` to `target_compile_defini
 
 ```
 pip install pyserial
-python Electrical/bus-test/tools/bus_test_log.py            # runs 'a'
-python Electrical/bus-test/tools/bus_test_log.py --cmd b
-python Electrical/bus-test/tools/bus_test_log.py --cmd 2 --cmd 6
+python Software/bus-test/tools/bus_test_log.py            # runs 'a'
+python Software/bus-test/tools/bus_test_log.py --cmd b
+python Software/bus-test/tools/bus_test_log.py --cmd 2 --cmd 6
 ```
 
 The script finds the ST-LINK port automatically, saves timestamped logs to `tools/logs/` (don't commit those), and exits with code 1 if any line starts with `[FAIL]`.

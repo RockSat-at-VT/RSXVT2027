@@ -2,7 +2,7 @@
 #define BT_CONFIG_H
 
 // bus test config for nucleo-h533re
-// pins match the cubemx msp in config/NUCLEO-H533RE/bus-test
+// pins match the cubemx msp in Electrical/config/NUCLEO-H533RE/bus-test
 //
 // i2c1  scl pb6  sda pb7
 // spi2  sck pb2  mosi pc1  miso pc2
