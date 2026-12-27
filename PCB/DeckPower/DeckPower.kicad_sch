@@ -4,6 +4,11 @@
 	(generator_version "10.0")
 	(uuid "1ce746d4-c132-4c02-a97d-ba9c5e9cb093")
 	(paper "A4")
+	(title_block
+		(title "Deck Power Board  | RSX2027")
+		(date "2026-12-27")
+		(rev "3")
+	)
 	(lib_symbols
 		(symbol "Connector:TestPoint"
 			(pin_numbers
@@ -1620,7 +1625,7 @@
 				(pin passive line
 					(at -3.81 -60.96 0)
 					(length 3.81)
-					(name "spi_clock_B"
+					(name "logic_timer_event_3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1656,7 +1661,7 @@
 				(pin passive line
 					(at -3.81 -66.04 0)
 					(length 3.81)
-					(name "spi_mosi_B"
+					(name "logic_gse_2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1728,7 +1733,7 @@
 				(pin passive line
 					(at -3.81 -76.2 0)
 					(length 3.81)
-					(name "spi_nss_B"
+					(name "SERVO_PWM"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1746,7 +1751,7 @@
 				(pin passive line
 					(at -3.81 -78.74 0)
 					(length 3.81)
-					(name "spi_ready_B"
+					(name "EJECT_SENSE"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2322,7 +2327,7 @@
 				(pin passive line
 					(at 43.18 -73.66 180)
 					(length 3.81)
-					(name "NC"
+					(name "GND"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2340,7 +2345,7 @@
 				(pin passive line
 					(at 43.18 -76.2 180)
 					(length 3.81)
-					(name "NC"
+					(name "GND"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2358,7 +2363,7 @@
 				(pin passive line
 					(at 43.18 -78.74 180)
 					(length 3.81)
-					(name "NC"
+					(name "GND"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2376,7 +2381,7 @@
 				(pin passive line
 					(at 43.18 -81.28 180)
 					(length 3.81)
-					(name "NC"
+					(name "GND"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2394,7 +2399,7 @@
 				(pin passive line
 					(at 43.18 -83.82 180)
 					(length 3.81)
-					(name "NC"
+					(name "+5V"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2412,7 +2417,7 @@
 				(pin passive line
 					(at 43.18 -86.36 180)
 					(length 3.81)
-					(name "NC"
+					(name "+5V"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2430,7 +2435,7 @@
 				(pin passive line
 					(at 43.18 -88.9 180)
 					(length 3.81)
-					(name "NC"
+					(name "+5V"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2448,7 +2453,7 @@
 				(pin passive line
 					(at 43.18 -91.44 180)
 					(length 3.81)
-					(name "NC"
+					(name "+5V"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -3713,7 +3718,7 @@
 	)
 	(text "Servo Power\n&\nServo Signal"
 		(exclude_from_sim no)
-		(at 222.504 146.558 0)
+		(at 253.492 147.066 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3744,6 +3749,18 @@
 		)
 		(uuid "3b1eeea4-ba88-41a3-9046-cd9259285242")
 	)
+	(text "Fleur Maravilla Gatchalian"
+		(exclude_from_sim no)
+		(at 259.08 190.246 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 170 17 255 1)
+			)
+			(justify left)
+		)
+		(uuid "3c873f60-2a4d-45c9-bf0d-0a7496ce3d41")
+	)
 	(text "Header Pins"
 		(exclude_from_sim no)
 		(at 202.438 18.034 0)
@@ -3757,7 +3774,7 @@
 	)
 	(text "Detects if the Cubesat\nhas left the Deck"
 		(exclude_from_sim no)
-		(at 193.04 146.812 0)
+		(at 202.692 146.558 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3777,7 +3794,7 @@
 		)
 		(uuid "8af3351a-4fcb-4b99-96ad-737aeb51713a")
 	)
-	(text "GSE-1 LED Indicator"
+	(text "GSE-2 LED Indicator"
 		(exclude_from_sim no)
 		(at 169.418 80.772 0)
 		(effects
@@ -3799,9 +3816,9 @@
 		)
 		(uuid "8ec95382-fc5f-4f7c-9d60-11311c3b2183")
 	)
-	(text "Draft Ejection Citcuitry"
+	(text "Ejection Circuits"
 		(exclude_from_sim no)
-		(at 188.722 130.556 0)
+		(at 185.674 130.556 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3821,9 +3838,9 @@
 		)
 		(uuid "9ff0486c-efaf-4fd0-957d-f7a982f4ea4a")
 	)
-	(text "TE-1 LED Indicator\n"
+	(text "TE-3 LED Indicator\n"
 		(exclude_from_sim no)
-		(at 170.434 32.512 0)
+		(at 170.434 27.432 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3832,7 +3849,7 @@
 		)
 		(uuid "abeddef9-cb95-4ea4-9119-60f2c252164c")
 	)
-	(text "Power pretection & eFuse"
+	(text "Power protection & eFuse"
 		(exclude_from_sim no)
 		(at 29.464 131.064 0)
 		(effects
@@ -3843,29 +3860,7 @@
 		)
 		(uuid "d12130b3-e7c4-490c-8aa4-53f7ea4924c0")
 	)
-	(text "Deck Power Board"
-		(exclude_from_sim no)
-		(at 200.406 189.738 0)
-		(effects
-			(font
-				(size 1.905 1.905)
-				(color 170 17 255 1)
-			)
-		)
-		(uuid "d2c778a0-d4fa-42f4-a3a1-54cec28c9a78")
-	)
-	(text "Nitinol Wire Sensing & Power"
-		(exclude_from_sim no)
-		(at 256.286 146.304 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(color 170 17 255 1)
-			)
-		)
-		(uuid "f43b4b0e-e3cc-473e-8a20-a153a74b00ab")
-	)
-	(text "GSE-1 & TE-1 Logic Level Converters"
+	(text "GSE-2 & TE-3 Logic Level Converters"
 		(exclude_from_sim no)
 		(at 108.204 17.272 0)
 		(effects
@@ -3931,6 +3926,12 @@
 		(uuid "6c70c2e1-12e7-4df8-ba68-07be64278156")
 	)
 	(junction
+		(at 73.66 157.48)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "91af9419-f6ff-4e8e-9dbb-f1c3668a260e")
+	)
+	(junction
 		(at 30.48 147.32)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3955,91 +3956,83 @@
 		(uuid "f1a75732-66e9-4ffd-81aa-e54df48bf8f4")
 	)
 	(no_connect
-		(at 256.54 109.22)
+		(at 267.97 69.85)
 		(uuid "0ab5a6b1-172a-4b1c-bb6c-9fee4bb2167b")
 	)
 	(no_connect
-		(at 209.55 91.44)
+		(at 267.97 62.23)
 		(uuid "109b5f47-1454-44c4-b3bb-cb8c662af043")
 	)
 	(no_connect
-		(at 256.54 116.84)
+		(at 267.97 80.01)
 		(uuid "18daaf6b-4ee7-4e0c-8c4c-25caadb2cb11")
 	)
 	(no_connect
-		(at 209.55 101.6)
+		(at 267.97 67.31)
 		(uuid "1d8c780f-495a-4de6-b224-38de7f81abad")
 	)
 	(no_connect
-		(at 256.54 86.36)
+		(at 267.97 85.09)
 		(uuid "2edc6ce2-a68f-4843-aa97-b5b69a4ccc3d")
 	)
 	(no_connect
-		(at 256.54 55.88)
+		(at 267.97 54.61)
 		(uuid "3e2a6ffd-b639-4d5f-9612-a54f012106c4")
 	)
 	(no_connect
-		(at 256.54 88.9)
+		(at 267.97 87.63)
 		(uuid "43ad3d44-d0a0-4654-8ddf-c91e23d1bf59")
 	)
 	(no_connect
-		(at 209.55 86.36)
+		(at 267.97 64.77)
 		(uuid "4b35c05d-8d01-4fe9-8ddb-1486f62b7926")
 	)
 	(no_connect
-		(at 256.54 33.02)
+		(at 267.97 31.75)
 		(uuid "53a8a226-cee5-4a28-b0ae-e7154bc911a3")
 	)
 	(no_connect
-		(at 256.54 45.72)
+		(at 267.97 44.45)
 		(uuid "546e103f-d67a-49a1-81c4-15a0d52bc1be")
 	)
 	(no_connect
-		(at 209.55 96.52)
+		(at 220.98 95.25)
 		(uuid "575a5f0b-4906-4dd6-a6b6-f88d0837422d")
 	)
 	(no_connect
-		(at 209.55 111.76)
+		(at 220.98 110.49)
 		(uuid "58f79294-78c4-4863-946d-adcdd47d323f")
 	)
 	(no_connect
-		(at 256.54 99.06)
-		(uuid "5a81636b-69f1-44e5-b102-788d24350ea9")
-	)
-	(no_connect
-		(at 209.55 58.42)
+		(at 220.98 57.15)
 		(uuid "5d8f38f1-a904-494c-973a-0a45f5aee6a4")
 	)
 	(no_connect
-		(at 209.55 50.8)
+		(at 220.98 49.53)
 		(uuid "5fdf2ef9-9e0a-40e2-91ec-2685022b0340")
 	)
 	(no_connect
-		(at 209.55 68.58)
+		(at 220.98 67.31)
 		(uuid "608f3155-7444-4408-8562-a3e101860bfc")
 	)
 	(no_connect
-		(at 209.55 38.1)
+		(at 220.98 36.83)
 		(uuid "6de44af9-eafc-44e2-8076-89a1f4774fe4")
 	)
 	(no_connect
-		(at 256.54 106.68)
-		(uuid "703a83e1-c491-46b8-92ad-719da9d696c1")
-	)
-	(no_connect
-		(at 256.54 53.34)
+		(at 267.97 52.07)
 		(uuid "73946512-1e68-4ebc-8c77-d460ea3969a4")
 	)
 	(no_connect
-		(at 209.55 66.04)
+		(at 220.98 64.77)
 		(uuid "81ca1640-6a4f-44cb-bda9-c8f45ddba101")
 	)
 	(no_connect
-		(at 209.55 76.2)
+		(at 220.98 74.93)
 		(uuid "88ecd31e-ab42-463c-bb41-206c2d828b6a")
 	)
 	(no_connect
-		(at 256.54 58.42)
+		(at 267.97 57.15)
 		(uuid "8e5fb400-086e-46d0-9b56-ce4b562f1384")
 	)
 	(no_connect
@@ -4047,83 +4040,75 @@
 		(uuid "9c153439-670a-425f-a9c4-7b1d1e6337f6")
 	)
 	(no_connect
-		(at 256.54 30.48)
+		(at 267.97 29.21)
 		(uuid "a164082c-b25e-4fa4-b7c3-db12245bb991")
 	)
 	(no_connect
-		(at 256.54 50.8)
+		(at 267.97 49.53)
 		(uuid "a772a1a4-1623-43ba-ac24-e6cc69509905")
 	)
 	(no_connect
-		(at 209.55 43.18)
+		(at 220.98 41.91)
 		(uuid "a810cea7-6e2d-4150-8837-8e83d47610e1")
 	)
 	(no_connect
-		(at 256.54 91.44)
+		(at 267.97 90.17)
 		(uuid "b03c177e-46e7-44ed-b5f2-1693e5ec82f0")
 	)
 	(no_connect
-		(at 209.55 33.02)
+		(at 220.98 31.75)
 		(uuid "bdb6af9a-c8f0-4b0a-9efb-497b2f1dd7fc")
 	)
 	(no_connect
-		(at 209.55 60.96)
+		(at 220.98 59.69)
 		(uuid "c8a066d0-0e18-43a3-ad6b-1632079d264b")
 	)
 	(no_connect
-		(at 256.54 101.6)
-		(uuid "ca17cd38-b44e-4d6d-b411-5c7d29d82a3d")
-	)
-	(no_connect
-		(at 256.54 96.52)
+		(at 267.97 95.25)
 		(uuid "cd56faf8-0f51-4577-8733-a1eb8e0cd92c")
 	)
 	(no_connect
-		(at 209.55 114.3)
+		(at 220.98 113.03)
 		(uuid "ce6f2586-b460-41e2-9981-13cf4aafcb3c")
 	)
 	(no_connect
-		(at 256.54 114.3)
+		(at 267.97 77.47)
 		(uuid "cf437d07-3344-40c8-af0c-1383002127c0")
 	)
 	(no_connect
-		(at 256.54 104.14)
-		(uuid "d5af526b-9ade-48da-99e2-e28528d01526")
-	)
-	(no_connect
-		(at 256.54 38.1)
+		(at 267.97 36.83)
 		(uuid "d62e5ff9-eaae-4ed5-b921-dfe367640435")
 	)
 	(no_connect
-		(at 209.55 78.74)
+		(at 220.98 77.47)
 		(uuid "e703b5f9-e289-4a05-b859-4a18a9992488")
 	)
 	(no_connect
-		(at 256.54 40.64)
+		(at 267.97 39.37)
 		(uuid "e789a68d-7e4d-4997-abe5-8c60a70fc385")
 	)
 	(no_connect
-		(at 209.55 104.14)
+		(at 267.97 59.69)
 		(uuid "ee7de0e8-798e-4890-be0c-290e1a0e04bb")
 	)
 	(no_connect
-		(at 209.55 48.26)
+		(at 220.98 46.99)
 		(uuid "ef384974-3f95-46af-a50d-ee28ad229ae9")
 	)
 	(no_connect
-		(at 256.54 93.98)
+		(at 267.97 92.71)
 		(uuid "f80e3325-1977-45cc-987a-301d506ab121")
 	)
 	(no_connect
-		(at 256.54 83.82)
+		(at 267.97 82.55)
 		(uuid "fc975dae-5116-4aae-b759-c209795c7464")
 	)
 	(no_connect
-		(at 256.54 48.26)
+		(at 267.97 46.99)
 		(uuid "fde0586b-b440-4354-9720-b969ebd89478")
 	)
 	(no_connect
-		(at 256.54 111.76)
+		(at 267.97 74.93)
 		(uuid "fea72c83-a665-4827-bcc1-7ffe273a496e")
 	)
 	(wire
@@ -4165,16 +4150,6 @@
 			(type default)
 		)
 		(uuid "12b991ab-a037-452a-9282-0ad7ec0662ff")
-	)
-	(wire
-		(pts
-			(xy 68.58 168.91) (xy 73.66 168.91)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "198dd577-1a62-4df6-9795-d8eadddf08a8")
 	)
 	(wire
 		(pts
@@ -4418,6 +4393,16 @@
 	)
 	(wire
 		(pts
+			(xy 73.66 166.37) (xy 73.66 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "89a66294-1e4e-4bd4-a767-8aa32bfb4920")
+	)
+	(wire
+		(pts
 			(xy 95.25 95.25) (xy 107.95 95.25)
 		)
 		(stroke
@@ -4608,6 +4593,16 @@
 	)
 	(wire
 		(pts
+			(xy 68.58 157.48) (xy 73.66 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d34276d2-1d54-4bb2-9daf-01461825d4d1")
+	)
+	(wire
+		(pts
 			(xy 107.95 46.99) (xy 107.95 49.53)
 		)
 		(stroke
@@ -4668,16 +4663,6 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 153.67) (xy 73.66 168.91)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e624e88a-2274-4340-8ebc-f36706d08f61")
-	)
-	(wire
-		(pts
 			(xy 83.82 153.67) (xy 83.82 154.94)
 		)
 		(stroke
@@ -4695,6 +4680,16 @@
 			(type default)
 		)
 		(uuid "e704d13b-2468-4e94-b47a-91774eae2cd4")
+	)
+	(wire
+		(pts
+			(xy 73.66 153.67) (xy 73.66 161.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e7d8f9a3-0f92-45c2-8e09-f272d90b9f41")
 	)
 	(wire
 		(pts
@@ -17822,7 +17817,7 @@
 			)
 		)
 	)
-	(global_label "logic_gse_1"
+	(global_label "logic_gse_2"
 		(shape bidirectional)
 		(at 161.29 154.94 180)
 		(fields_autoplaced yes)
@@ -17846,19 +17841,19 @@
 			)
 		)
 	)
-	(global_label "logic_gse_1"
+	(global_label "logic_gse_2"
 		(shape bidirectional)
-		(at 256.54 63.5 0)
+		(at 220.98 90.17 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "237a59d1-b152-4b69-ad67-d94ef09c3607")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 271.7035 63.5 0)
+			(at 283.1335 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17870,7 +17865,7 @@
 			)
 		)
 	)
-	(global_label "logic_timer_event_1"
+	(global_label "logic_timer_event_3"
 		(shape bidirectional)
 		(at 161.29 152.4 180)
 		(fields_autoplaced yes)
@@ -17894,42 +17889,19 @@
 			)
 		)
 	)
-	(global_label "NITINOL_RELEASE_OUT"
+	(global_label "logic_timer_event_3"
 		(shape bidirectional)
-		(at 161.29 165.1 180)
+		(at 220.98 85.09 180)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "4638c9b4-2ad5-45ce-bb54-91c45f5b0fc8")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 161.29 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "logic_timer_event_1"
-		(shape bidirectional)
-		(at 256.54 66.04 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
 		(uuid "50f7fb23-2a09-4db5-a121-2d6b3cfa5075")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 279.3235 66.04 0)
+			(at 290.7535 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17941,7 +17913,7 @@
 			)
 		)
 	)
-	(global_label "logic_gse_1"
+	(global_label "logic_gse_2"
 		(shape bidirectional)
 		(at 128.27 87.63 0)
 		(fields_autoplaced yes)
@@ -17967,16 +17939,16 @@
 	)
 	(global_label "SERVO_PWM"
 		(shape bidirectional)
-		(at 256.54 68.58 0)
+		(at 220.98 100.33 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "867eb677-83eb-44c9-a670-4b2ae3c760d7")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 256.54 68.58 0)
+			(at 267.97 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17988,7 +17960,7 @@
 			)
 		)
 	)
-	(global_label "logic_timer_event_1"
+	(global_label "logic_timer_event_3"
 		(shape bidirectional)
 		(at 128.27 39.37 0)
 		(fields_autoplaced yes)
@@ -18014,16 +17986,16 @@
 	)
 	(global_label "EJECT_SENSE"
 		(shape bidirectional)
-		(at 256.54 60.96 0)
+		(at 220.98 102.87 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "d5ee6f60-2285-46f5-b158-46980339ff5f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 256.54 60.96 0)
+			(at 267.97 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18114,7 +18086,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 209.55 99.06 90)
+		(at 220.98 97.79 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -18125,7 +18097,7 @@
 		(fields_autoplaced yes)
 		(uuid "0167a0c3-2fa1-4aa1-bc72-2871cc4d1162")
 		(property "Reference" "#PWR041"
-			(at 213.36 99.06 0)
+			(at 224.79 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18136,7 +18108,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 205.74 99.0599 90)
+			(at 217.17 97.7899 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18147,7 +18119,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 209.55 99.06 0)
+			(at 220.98 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18158,7 +18130,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 209.55 99.06 0)
+			(at 220.98 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18169,7 +18141,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 209.55 99.06 0)
+			(at 220.98 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18193,7 +18165,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 256.54 43.18 90)
+		(at 267.97 41.91 90)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -18204,7 +18176,7 @@
 		(dnp no)
 		(uuid "043a9058-8307-42c7-95ed-be540d97ea7c")
 		(property "Reference" "#PWR062"
-			(at 262.89 43.18 0)
+			(at 274.32 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18215,7 +18187,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 261.62 43.18 0)
+			(at 273.05 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18226,7 +18198,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 256.54 43.18 0)
+			(at 267.97 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18237,7 +18209,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 256.54 43.18 0)
+			(at 267.97 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18248,7 +18220,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 256.54 43.18 0)
+			(at 267.97 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18359,7 +18331,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "09592306-deab-440f-801d-3340ab869fb2")
-		(property "Reference" "R52"
+		(property "Reference" "R5"
 			(at 76.2 171.4499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18423,7 +18395,7 @@
 		(instances
 			(project "DeckPower"
 				(path "/a63101c2-33fd-4fde-b0aa-80ff4ff71b25"
-					(reference "R52")
+					(reference "R5")
 					(unit 1)
 				)
 			)
@@ -18440,7 +18412,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0975bab2-4bb7-4b1e-b3d5-befba82c0f60")
-		(property "Reference" "Q17"
+		(property "Reference" "Q5"
 			(at 129.286 95.504 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18507,7 +18479,86 @@
 		(instances
 			(project "DeckPower"
 				(path "/a63101c2-33fd-4fde-b0aa-80ff4ff71b25"
-					(reference "Q17")
+					(reference "Q5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 267.97 97.79 90)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0c2536d3-182e-457b-b6db-c0e14d484719")
+		(property "Reference" "#PWR3091"
+			(at 274.32 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 273.05 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 267.97 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 267.97 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 267.97 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "34e7a913-5197-4fad-a665-f8e03fe1c457")
+		)
+		(instances
+			(project "DeckPower"
+				(path "/a63101c2-33fd-4fde-b0aa-80ff4ff71b25"
+					(reference "#PWR3091")
 					(unit 1)
 				)
 			)
@@ -18525,7 +18576,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0d759878-41d3-477f-94e1-6368ccdf1caf")
-		(property "Reference" "R53"
+		(property "Reference" "R1"
 			(at 71.12 39.3701 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18589,7 +18640,7 @@
 		(instances
 			(project "DeckPower"
 				(path "/a63101c2-33fd-4fde-b0aa-80ff4ff71b25"
-					(reference "R53")
+					(reference "R1")
 					(unit 1)
 				)
 			)
@@ -18617,7 +18668,7 @@
 				)
 			)
 		)
-		(property "Value" "+TE-1"
+		(property "Value" "+TE-3"
 			(at 154.178 139.7 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18683,25 +18734,25 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0df511b5-d35c-4264-a013-620bcdb455fa")
-		(property "Reference" "TP29"
-			(at 168.91 170.18 90)
+		(property "Reference" "TP13"
+			(at 162.6 169.19 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.9 0.9)
 				)
 			)
 		)
-		(property "Value" "TestPoint"
-			(at 168.2877 171.1325 90)
-			(hide yes)
+		(property "Value" "PWM"
+			(at 166.116 170.18 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_Keystone_5019_Miniature"
@@ -18743,7 +18794,7 @@
 		(instances
 			(project "DeckPower"
 				(path "/a63101c2-33fd-4fde-b0aa-80ff4ff71b25"
-					(reference "TP29")
+					(reference "TP13")
 					(unit 1)
 				)
 			)
@@ -18771,7 +18822,7 @@
 				)
 			)
 		)
-		(property "Value" "+TE-1"
+		(property "Value" "+TE-3"
 			(at 107.696 29.972 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19062,6 +19113,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 168.91 35.56 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "173c0d31-d433-4b41-859d-30ae27965562")
+		(property "Reference" "#FLG014"
+			(at 168.91 33.655 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 168.91 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 168.91 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 168.91 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 168.91 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "36bb9540-7537-4175-906a-1e7c49d7fd68")
+		)
+		(instances
+			(project "DeckPower"
+				(path "/a63101c2-33fd-4fde-b0aa-80ff4ff71b25"
+					(reference "#FLG014")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C_Small")
 		(at 95.25 52.07 0)
 		(unit 1)
@@ -19072,7 +19201,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "19104c21-e883-4144-b495-f8291f5afed5")
-		(property "Reference" "C95"
+		(property "Reference" "C1"
 			(at 102.616 51.816 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19136,7 +19265,7 @@
 		(instances
 			(project "DeckPower"
 				(path "/a63101c2-33fd-4fde-b0aa-80ff4ff71b25"
-					(reference "C95")
+					(reference "C1")
 					(unit 1)
 				)
 			)
@@ -19149,14 +19278,24 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1c30e7ee-df64-47d3-a84c-0be3d4948dd1")
-		(property "Reference" "TP13"
-			(at 166.37 137.1599 90)
+		(property "Reference" "TP1"
+			(at 162.6 136.17 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.9 0.9)
+				)
+			)
+		)
+		(property "Value" "+GSE-2"
+			(at 166.116 137.16 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19166,18 +19305,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "TestPoint"
-			(at 164.592 134.62 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Keystone_5019_Miniature"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
 			(at 161.29 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -19216,7 +19344,7 @@
 		(instances
 			(project "DeckPower"
 				(path "/a63101c2-33fd-4fde-b0aa-80ff4ff71b25"
-					(reference "TP13")
+					(reference "TP1")
 					(unit 1)
 				)
 			)
@@ -19224,7 +19352,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 256.54 35.56 270)
+		(at 267.97 34.29 270)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -19236,7 +19364,7 @@
 		(fields_autoplaced yes)
 		(uuid "1d164524-c58b-42ac-bbbf-d45ac8dbe7e1")
 		(property "Reference" "#PWR061"
-			(at 252.73 35.56 0)
+			(at 264.16 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19247,7 +19375,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 260.35 35.5599 90)
+			(at 271.78 34.2899 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19258,7 +19386,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 256.54 35.56 0)
+			(at 267.97 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19269,7 +19397,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 256.54 35.56 0)
+			(at 267.97 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19280,7 +19408,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 256.54 35.56 0)
+			(at 267.97 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19393,7 +19521,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "20243a1a-735b-4881-9f4a-12467ab770ec")
-		(property "Reference" "D16"
+		(property "Reference" "D5"
 			(at 179.07 98.1074 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19468,7 +19596,7 @@
 		(instances
 			(project "DeckPower"
 				(path "/a63101c2-33fd-4fde-b0aa-80ff4ff71b25"
-					(reference "D16")
+					(reference "D5")
 					(unit 1)
 				)
 			)
@@ -19497,7 +19625,7 @@
 				)
 			)
 		)
-		(property "Value" "+GSE-1"
+		(property "Value" "+GSE-2"
 			(at 157.48 137.1599 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19778,6 +19906,17 @@
 				)
 			)
 		)
+		(property "Label" "WALLOPS PWR"
+			(at 125.73 147.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 		(pin "9"
 			(uuid "33b862e0-547c-4463-9c0f-4b96932bee8c")
 		)
@@ -19906,7 +20045,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2e5c8550-109b-4b1a-b513-1577c0225aec")
-		(property "Reference" "R77"
+		(property "Reference" "R13"
 			(at 166.37 40.6399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19970,7 +20109,7 @@
 		(instances
 			(project "DeckPower"
 				(path "/a63101c2-33fd-4fde-b0aa-80ff4ff71b25"
-					(reference "R77")
+					(reference "R13")
 					(unit 1)
 				)
 			)
@@ -19988,7 +20127,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "314f0993-7c19-4499-8f3f-297d74c17698")
-		(property "Reference" "Q16"
+		(property "Reference" "Q4"
 			(at 129.54 45.7199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20055,7 +20194,7 @@
 		(instances
 			(project "DeckPower"
 				(path "/a63101c2-33fd-4fde-b0aa-80ff4ff71b25"
-					(reference "Q16")
+					(reference "Q4")
 					(unit 1)
 				)
 			)
@@ -20150,7 +20289,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "360b3c88-294d-4841-adf7-7c28f9a00b9f")
-		(property "Reference" "R48"
+		(property "Reference" "R7"
 			(at 110.49 38.0999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20214,7 +20353,7 @@
 		(instances
 			(project "DeckPower"
 				(path "/a63101c2-33fd-4fde-b0aa-80ff4ff71b25"
-					(reference "R48")
+					(reference "R7")
 					(unit 1)
 				)
 			)
@@ -20222,7 +20361,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 209.55 35.56 270)
+		(at 220.98 34.29 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -20232,7 +20371,7 @@
 		(dnp no)
 		(uuid "37fb6c8a-500b-4e59-aa97-5a1870ba71ba")
 		(property "Reference" "#PWR030"
-			(at 203.2 35.56 0)
+			(at 214.63 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20243,7 +20382,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 204.47 35.56 0)
+			(at 215.9 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20254,7 +20393,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 209.55 35.56 0)
+			(at 220.98 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20265,7 +20404,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 209.55 35.56 0)
+			(at 220.98 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20276,7 +20415,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 209.55 35.56 0)
+			(at 220.98 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20299,6 +20438,85 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 267.97 105.41 90)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "380a41dd-f3fd-414b-bd24-d7f5d71b54c9")
+		(property "Reference" "#PWR3094"
+			(at 274.32 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 273.05 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 267.97 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 267.97 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 267.97 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "08b95c93-443c-455b-b87d-e6bfe2a721c8")
+		)
+		(instances
+			(project "DeckPower"
+				(path "/a63101c2-33fd-4fde-b0aa-80ff4ff71b25"
+					(reference "#PWR3094")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 175.26 90.17 0)
 		(unit 1)
@@ -20310,7 +20528,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "395523cf-3be1-4e48-bdf0-f5eee16613bd")
-		(property "Reference" "R76"
+		(property "Reference" "R16"
 			(at 177.8 88.8999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20374,7 +20592,7 @@
 		(instances
 			(project "DeckPower"
 				(path "/a63101c2-33fd-4fde-b0aa-80ff4ff71b25"
-					(reference "R76")
+					(reference "R16")
 					(unit 1)
 				)
 			)
@@ -20382,7 +20600,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 209.55 30.48 90)
+		(at 220.98 29.21 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -20392,7 +20610,7 @@
 		(dnp no)
 		(uuid "3fbdc8b2-86c0-442a-b681-c2db778187eb")
 		(property "Reference" "#PWR047"
-			(at 213.36 30.48 0)
+			(at 224.79 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20403,7 +20621,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 204.724 33.782 0)
+			(at 216.154 32.512 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20414,7 +20632,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 209.55 30.48 0)
+			(at 220.98 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20425,7 +20643,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 209.55 30.48 0)
+			(at 220.98 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20436,7 +20654,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 209.55 30.48 0)
+			(at 220.98 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20469,25 +20687,25 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4171cb63-1563-4e56-a33f-2cfca4657037")
-		(property "Reference" "TP23"
-			(at 168.91 162.56 90)
+		(property "Reference" "TP11"
+			(at 162.6 161.57 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.9 0.9)
 				)
 			)
 		)
-		(property "Value" "TestPoint"
-			(at 168.2877 163.5125 90)
-			(hide yes)
+		(property "Value" "VBUS"
+			(at 166.116 162.56 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_Keystone_5019_Miniature"
@@ -20529,7 +20747,7 @@
 		(instances
 			(project "DeckPower"
 				(path "/a63101c2-33fd-4fde-b0aa-80ff4ff71b25"
-					(reference "TP23")
+					(reference "TP11")
 					(unit 1)
 				)
 			)
@@ -20625,7 +20843,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "46df815d-6fbe-4d18-bc10-0812e8e08f7b")
-		(property "Reference" "D18"
+		(property "Reference" "D4"
 			(at 179.07 49.8474 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20700,7 +20918,7 @@
 		(instances
 			(project "DeckPower"
 				(path "/a63101c2-33fd-4fde-b0aa-80ff4ff71b25"
-					(reference "D18")
+					(reference "D4")
 					(unit 1)
 				)
 			)
@@ -20708,7 +20926,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 209.55 116.84 270)
+		(at 220.98 115.57 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -20718,7 +20936,7 @@
 		(dnp no)
 		(uuid "472a27ee-0b49-41df-aa96-e93e01582b81")
 		(property "Reference" "#PWR044"
-			(at 203.2 116.84 0)
+			(at 214.63 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20729,7 +20947,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 204.47 116.84 0)
+			(at 215.9 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20740,7 +20958,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 209.55 116.84 0)
+			(at 220.98 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20751,7 +20969,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 209.55 116.84 0)
+			(at 220.98 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20762,7 +20980,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 209.55 116.84 0)
+			(at 220.98 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20795,25 +21013,25 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4931ec8c-ca97-4b56-a714-f696842545b0")
-		(property "Reference" "TP28"
-			(at 168.91 167.64 90)
+		(property "Reference" "TP12"
+			(at 162.6 166.65 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.9 0.9)
 				)
 			)
 		)
-		(property "Value" "TestPoint"
-			(at 168.2877 168.5925 90)
-			(hide yes)
+		(property "Value" "EJECT"
+			(at 166.116 167.64 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_Keystone_5019_Miniature"
@@ -20855,7 +21073,7 @@
 		(instances
 			(project "DeckPower"
 				(path "/a63101c2-33fd-4fde-b0aa-80ff4ff71b25"
-					(reference "TP28")
+					(reference "TP12")
 					(unit 1)
 				)
 			)
@@ -20873,7 +21091,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4945471d-8617-4bb5-92a3-9e095cefcf06")
-		(property "Reference" "R54"
+		(property "Reference" "R2"
 			(at 71.12 88.9001 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20937,7 +21155,7 @@
 		(instances
 			(project "DeckPower"
 				(path "/a63101c2-33fd-4fde-b0aa-80ff4ff71b25"
-					(reference "R54")
+					(reference "R2")
 					(unit 1)
 				)
 			)
@@ -21023,7 +21241,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 209.55 40.64 270)
+		(at 220.98 39.37 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -21033,7 +21251,7 @@
 		(dnp no)
 		(uuid "4f654086-acdf-4501-bd40-072359525aea")
 		(property "Reference" "#PWR031"
-			(at 203.2 40.64 0)
+			(at 214.63 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21044,7 +21262,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 204.47 40.64 0)
+			(at 215.9 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21055,7 +21273,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 209.55 40.64 0)
+			(at 220.98 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21066,7 +21284,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 209.55 40.64 0)
+			(at 220.98 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21077,7 +21295,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 209.55 40.64 0)
+			(at 220.98 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21111,7 +21329,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "515f8f22-5ce8-41d1-9177-60498a715c54")
-		(property "Reference" "R74"
+		(property "Reference" "R12"
 			(at 128.27 81.2799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21175,7 +21393,7 @@
 		(instances
 			(project "DeckPower"
 				(path "/a63101c2-33fd-4fde-b0aa-80ff4ff71b25"
-					(reference "R74")
+					(reference "R12")
 					(unit 1)
 				)
 			)
@@ -21193,7 +21411,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "523f1e5b-1026-4920-979f-b641a0d3d94f")
-		(property "Reference" "R75"
+		(property "Reference" "R14"
 			(at 166.37 88.8999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21257,7 +21475,7 @@
 		(instances
 			(project "DeckPower"
 				(path "/a63101c2-33fd-4fde-b0aa-80ff4ff71b25"
-					(reference "R75")
+					(reference "R14")
 					(unit 1)
 				)
 			)
@@ -21270,14 +21488,24 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "539ba3e1-8251-4405-8c90-0aa298f2387e")
-		(property "Reference" "TP14"
-			(at 166.37 139.6999 90)
+		(property "Reference" "TP2"
+			(at 162.6 138.71 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.9 0.9)
+				)
+			)
+		)
+		(property "Value" "+TE-3"
+			(at 166.116 139.7 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21287,18 +21515,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "TestPoint"
-			(at 164.592 137.16 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Keystone_5019_Miniature"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
 			(at 161.29 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -21337,7 +21554,7 @@
 		(instances
 			(project "DeckPower"
 				(path "/a63101c2-33fd-4fde-b0aa-80ff4ff71b25"
-					(reference "TP14")
+					(reference "TP2")
 					(unit 1)
 				)
 			)
@@ -21365,7 +21582,7 @@
 				)
 			)
 		)
-		(property "Value" "+GSE-1"
+		(property "Value" "+GSE-2"
 			(at 25.4 147.32 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21423,7 +21640,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 209.55 81.28 270)
+		(at 220.98 80.01 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -21433,7 +21650,7 @@
 		(dnp no)
 		(uuid "59669b48-8df5-4116-8ff0-87f9a8e5f0b6")
 		(property "Reference" "#PWR037"
-			(at 203.2 81.28 0)
+			(at 214.63 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21444,7 +21661,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 204.47 81.28 0)
+			(at 215.9 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21455,7 +21672,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 209.55 81.28 0)
+			(at 220.98 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21466,7 +21683,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 209.55 81.28 0)
+			(at 220.98 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21477,7 +21694,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 209.55 81.28 0)
+			(at 220.98 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21510,7 +21727,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5aef5993-f48b-4cb1-9ceb-e7e012ea877f")
-		(property "Reference" "C96"
+		(property "Reference" "C2"
 			(at 102.616 100.076 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21574,7 +21791,7 @@
 		(instances
 			(project "DeckPower"
 				(path "/a63101c2-33fd-4fde-b0aa-80ff4ff71b25"
-					(reference "C96")
+					(reference "C2")
 					(unit 1)
 				)
 			)
@@ -21660,6 +21877,88 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R_Small")
+		(at 73.66 163.83 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5f1d520c-c003-4b7b-a9fa-d4e98f5c3923")
+		(property "Reference" "R4"
+			(at 76.2 162.5599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "20k"
+			(at 76.2 165.0999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 73.66 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 73.66 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 73.66 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ef1890b8-4117-424e-bc50-2bebf2bfd778")
+		)
+		(pin "2"
+			(uuid "255a89b5-1e74-45b8-aa8c-9d87932a0f49")
+		)
+		(instances
+			(project "DeckPower"
+				(path "/a63101c2-33fd-4fde-b0aa-80ff4ff71b25"
+					(reference "R4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3.3V")
 		(at 167.64 83.82 90)
 		(unit 1)
@@ -21682,7 +21981,7 @@
 				)
 			)
 		)
-		(property "Value" "+GSE-1"
+		(property "Value" "+GSE-2"
 			(at 163.83 83.8199 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21838,7 +22137,7 @@
 				)
 			)
 		)
-		(property "Value" "+TE-1"
+		(property "Value" "+TE-3"
 			(at 110.998 158.75 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21895,7 +22194,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 209.55 109.22 90)
+		(at 220.98 107.95 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -21906,7 +22205,7 @@
 		(fields_autoplaced yes)
 		(uuid "6734bd8a-977b-46b5-a51f-d77e00fd863f")
 		(property "Reference" "#PWR043"
-			(at 213.36 109.22 0)
+			(at 224.79 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21917,7 +22216,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 205.74 109.2199 90)
+			(at 217.17 107.9499 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21928,7 +22227,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 209.55 109.22 0)
+			(at 220.98 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21939,7 +22238,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 209.55 109.22 0)
+			(at 220.98 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21950,7 +22249,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 209.55 109.22 0)
+			(at 220.98 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21979,14 +22278,24 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "68699813-634e-420c-9a51-f7c3b69200a7")
-		(property "Reference" "TP22"
-			(at 166.37 144.7799 90)
+		(property "Reference" "TP4"
+			(at 162.6 143.79 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.9 0.9)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 166.116 144.78 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21996,18 +22305,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "TestPoint"
-			(at 164.592 142.24 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Keystone_5019_Miniature"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
 			(at 161.29 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -22046,7 +22344,7 @@
 		(instances
 			(project "DeckPower"
 				(path "/a63101c2-33fd-4fde-b0aa-80ff4ff71b25"
-					(reference "TP22")
+					(reference "TP4")
 					(unit 1)
 				)
 			)
@@ -22064,7 +22362,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6a4ec3ef-f37c-4bd2-b151-85e251533376")
-		(property "Reference" "D14"
+		(property "Reference" "D3"
 			(at 87.63 159.0674 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22139,7 +22437,7 @@
 		(instances
 			(project "DeckPower"
 				(path "/a63101c2-33fd-4fde-b0aa-80ff4ff71b25"
-					(reference "D14")
+					(reference "D3")
 					(unit 1)
 				)
 			)
@@ -22381,7 +22679,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 209.55 71.12 90)
+		(at 220.98 69.85 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -22392,7 +22690,7 @@
 		(fields_autoplaced yes)
 		(uuid "761a1117-7e62-442b-b0fb-46e1ec8a3ced")
 		(property "Reference" "#PWR036"
-			(at 213.36 71.12 0)
+			(at 224.79 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22403,7 +22701,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 205.74 71.1199 90)
+			(at 217.17 69.8499 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22414,7 +22712,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 209.55 71.12 0)
+			(at 220.98 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22425,7 +22723,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 209.55 71.12 0)
+			(at 220.98 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22436,7 +22734,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 209.55 71.12 0)
+			(at 220.98 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22538,7 +22836,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 209.55 106.68 270)
+		(at 220.98 105.41 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -22548,7 +22846,7 @@
 		(dnp no)
 		(uuid "7c67c18c-4e1a-4f4a-9b7a-575356c72ff7")
 		(property "Reference" "#PWR042"
-			(at 203.2 106.68 0)
+			(at 214.63 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22559,7 +22857,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 204.47 106.68 0)
+			(at 215.9 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22570,7 +22868,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 209.55 106.68 0)
+			(at 220.98 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22581,7 +22879,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 209.55 106.68 0)
+			(at 220.98 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22592,7 +22890,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 209.55 106.68 0)
+			(at 220.98 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22705,26 +23003,25 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "865c8658-7574-4c80-a5e7-6f1420eb0909")
-		(property "Reference" "TP19"
-			(at 166.37 152.3999 90)
+		(property "Reference" "TP7"
+			(at 162.6 151.41 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.9 0.9)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "TestPoint"
-			(at 164.592 149.86 90)
-			(hide yes)
+		(property "Value" "LGC-TE-3"
+			(at 166.116 152.4 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.95 0.95)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_Keystone_5019_Miniature"
@@ -22766,7 +23063,7 @@
 		(instances
 			(project "DeckPower"
 				(path "/a63101c2-33fd-4fde-b0aa-80ff4ff71b25"
-					(reference "TP19")
+					(reference "TP7")
 					(unit 1)
 				)
 			)
@@ -22774,7 +23071,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 209.55 53.34 270)
+		(at 220.98 52.07 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -22784,7 +23081,7 @@
 		(dnp no)
 		(uuid "880f2c73-588c-4d36-8c72-8604ffec0e63")
 		(property "Reference" "#PWR033"
-			(at 203.2 53.34 0)
+			(at 214.63 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22795,7 +23092,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 204.47 53.34 0)
+			(at 215.9 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22806,7 +23103,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 209.55 53.34 0)
+			(at 220.98 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22817,7 +23114,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 209.55 53.34 0)
+			(at 220.98 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22828,7 +23125,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 209.55 53.34 0)
+			(at 220.98 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22851,6 +23148,85 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 267.97 102.87 90)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8934cda9-d351-4fa7-a196-112569ff3f24")
+		(property "Reference" "#PWR3093"
+			(at 274.32 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 273.05 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 267.97 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 267.97 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 267.97 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "26030c34-a6f1-45e4-8528-77fcc47d6073")
+		)
+		(instances
+			(project "DeckPower"
+				(path "/a63101c2-33fd-4fde-b0aa-80ff4ff71b25"
+					(reference "#PWR3093")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector:TestPoint")
 		(at 161.29 160.02 270)
 		(mirror x)
@@ -22863,8 +23239,18 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8dee286e-80ae-4bc1-b79c-8fc7522e8d0c")
-		(property "Reference" "TP18"
-			(at 166.37 160.0199 90)
+		(property "Reference" "TP10"
+			(at 162.6 159.03 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.9 0.9)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 166.116 160.02 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22872,17 +23258,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-			)
-		)
-		(property "Value" "TestPoint"
-			(at 164.592 157.48 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_Keystone_5019_Miniature"
@@ -22924,7 +23299,7 @@
 		(instances
 			(project "DeckPower"
 				(path "/a63101c2-33fd-4fde-b0aa-80ff4ff71b25"
-					(reference "TP18")
+					(reference "TP10")
 					(unit 1)
 				)
 			)
@@ -23031,7 +23406,7 @@
 				)
 			)
 		)
-		(property "Value" "+TE-1"
+		(property "Value" "+TE-3"
 			(at 160.528 35.56 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23098,7 +23473,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9a84b132-1989-4aff-a38c-77c00c699d52")
-		(property "Reference" "Q5"
+		(property "Reference" "Q1"
 			(at 72.39 55.8799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23165,7 +23540,7 @@
 		(instances
 			(project "DeckPower"
 				(path "/a63101c2-33fd-4fde-b0aa-80ff4ff71b25"
-					(reference "Q5")
+					(reference "Q1")
 					(unit 1)
 				)
 			)
@@ -23184,8 +23559,18 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9f5c7ce2-5772-4a0e-bb6b-eddc0e6c0b8e")
-		(property "Reference" "TP21"
-			(at 166.37 142.2399 90)
+		(property "Reference" "TP3"
+			(at 162.6 141.25 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.9 0.9)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 166.116 142.24 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23193,17 +23578,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-			)
-		)
-		(property "Value" "TestPoint"
-			(at 164.592 139.7 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_Keystone_5019_Miniature"
@@ -23245,7 +23619,7 @@
 		(instances
 			(project "DeckPower"
 				(path "/a63101c2-33fd-4fde-b0aa-80ff4ff71b25"
-					(reference "TP21")
+					(reference "TP3")
 					(unit 1)
 				)
 			)
@@ -23331,7 +23705,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 209.55 63.5 270)
+		(at 220.98 62.23 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -23341,7 +23715,7 @@
 		(dnp no)
 		(uuid "a39e44f8-6d00-4c2a-92d8-c85d7485654b")
 		(property "Reference" "#PWR035"
-			(at 203.2 63.5 0)
+			(at 214.63 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23352,7 +23726,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 204.47 63.5 0)
+			(at 215.9 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23363,7 +23737,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 209.55 63.5 0)
+			(at 220.98 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23374,7 +23748,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 209.55 63.5 0)
+			(at 220.98 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23385,7 +23759,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 209.55 63.5 0)
+			(at 220.98 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23408,88 +23782,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 161.29 154.94 270)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "a3b634f6-bb28-4e5a-ab62-fbf57fb6efb7")
-		(property "Reference" "TP20"
-			(at 166.37 154.9399 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TestPoint"
-			(at 164.592 152.4 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Keystone_5019_Miniature"
-			(at 161.29 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 161.29 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 161.29 154.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "546d19ea-97c7-484a-a1ed-7bb358c102d3")
-		)
-		(instances
-			(project "DeckPower"
-				(path "/a63101c2-33fd-4fde-b0aa-80ff4ff71b25"
-					(reference "TP20")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+3.3V")
-		(at 209.55 83.82 90)
+		(at 220.98 82.55 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -23500,7 +23794,7 @@
 		(fields_autoplaced yes)
 		(uuid "a48ea65e-33f8-46e6-ac08-586921825d8b")
 		(property "Reference" "#PWR038"
-			(at 213.36 83.82 0)
+			(at 224.79 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23511,7 +23805,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 205.74 83.8199 90)
+			(at 217.17 82.5499 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23522,7 +23816,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 209.55 83.82 0)
+			(at 220.98 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23533,7 +23827,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 209.55 83.82 0)
+			(at 220.98 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23544,7 +23838,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 209.55 83.82 0)
+			(at 220.98 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23734,7 +24028,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ad69f2dd-864d-4ad9-98e6-4b4b870a74dc")
-		(property "Reference" "R73"
+		(property "Reference" "R10"
 			(at 110.49 99.0599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23798,7 +24092,7 @@
 		(instances
 			(project "DeckPower"
 				(path "/a63101c2-33fd-4fde-b0aa-80ff4ff71b25"
-					(reference "R73")
+					(reference "R10")
 					(unit 1)
 				)
 			)
@@ -23816,7 +24110,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "add179c0-849c-4703-9a69-dc1deb4ee5ce")
-		(property "Reference" "D13"
+		(property "Reference" "D2"
 			(at 72.39 95.5674 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23891,7 +24185,7 @@
 		(instances
 			(project "DeckPower"
 				(path "/a63101c2-33fd-4fde-b0aa-80ff4ff71b25"
-					(reference "D13")
+					(reference "D2")
 					(unit 1)
 				)
 			)
@@ -23899,7 +24193,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 256.54 76.2 270)
+		(at 267.97 110.49 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -23909,7 +24203,7 @@
 		(dnp no)
 		(uuid "ae9c930e-7b91-4f08-8617-e88aa08f1cf4")
 		(property "Reference" "#PWR0942"
-			(at 256.54 76.2 0)
+			(at 267.97 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23920,7 +24214,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 260.74 76.2 90)
+			(at 272.17 110.49 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23930,7 +24224,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 256.54 76.2 0)
+			(at 267.97 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23941,7 +24235,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 256.54 76.2 0)
+			(at 267.97 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23952,7 +24246,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \\\"+5V\\\""
-			(at 256.54 76.2 0)
+			(at 267.97 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23976,7 +24270,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 209.55 93.98 270)
+		(at 220.98 92.71 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -23986,7 +24280,7 @@
 		(dnp no)
 		(uuid "b01ec1f3-f9e6-44e8-898f-309fa375b49a")
 		(property "Reference" "#PWR040"
-			(at 203.2 93.98 0)
+			(at 214.63 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23997,7 +24291,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 204.47 93.98 0)
+			(at 215.9 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24008,7 +24302,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 209.55 93.98 0)
+			(at 220.98 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24019,7 +24313,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 209.55 93.98 0)
+			(at 220.98 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24030,7 +24324,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 209.55 93.98 0)
+			(at 220.98 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24047,6 +24341,83 @@
 			(project "DeckPower"
 				(path "/a63101c2-33fd-4fde-b0aa-80ff4ff71b25"
 					(reference "#PWR040")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 161.29 154.94 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b5294121-a23e-4501-879d-a99e091df642")
+		(property "Reference" "TP8"
+			(at 162.6 153.95 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.9 0.9)
+				)
+			)
+		)
+		(property "Value" "LGC-GSE-2"
+			(at 166.116 154.94 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.95 0.95)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Keystone_5019_Miniature"
+			(at 161.29 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 161.29 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 161.29 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f4d4ae46-2962-4a34-8061-98710b803202")
+		)
+		(instances
+			(project "DeckPower"
+				(path "/a63101c2-33fd-4fde-b0aa-80ff4ff71b25"
+					(reference "TP8")
 					(unit 1)
 				)
 			)
@@ -24215,14 +24586,24 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b7bb27a0-9c8b-4705-8e94-ac325e9daf5d")
-		(property "Reference" "TP16"
-			(at 166.37 149.8599 90)
+		(property "Reference" "TP6"
+			(at 162.6 148.87 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.9 0.9)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 166.116 149.86 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -24232,18 +24613,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "TestPoint"
-			(at 164.592 147.32 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Keystone_5019_Miniature"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
 			(at 161.29 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -24282,7 +24652,86 @@
 		(instances
 			(project "DeckPower"
 				(path "/a63101c2-33fd-4fde-b0aa-80ff4ff71b25"
-					(reference "TP16")
+					(reference "TP6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 267.97 100.33 90)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b8708822-e886-4a4a-84bd-6d2d1f9b72cf")
+		(property "Reference" "#PWR3092"
+			(at 274.32 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 273.05 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 267.97 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 267.97 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 267.97 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0a3b192e-4062-4c5e-a711-2400ed8b27da")
+		)
+		(instances
+			(project "DeckPower"
+				(path "/a63101c2-33fd-4fde-b0aa-80ff4ff71b25"
+					(reference "#PWR3092")
 					(unit 1)
 				)
 			)
@@ -24446,7 +24895,7 @@
 	)
 	(symbol
 		(lib_id "MainStackConnector:MainStackConnector")
-		(at 213.36 25.4 0)
+		(at 224.79 24.13 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -24456,7 +24905,7 @@
 		(dnp no)
 		(uuid "c09d55c7-8a46-49b4-a3e6-51573d3920da")
 		(property "Reference" "J4"
-			(at 232.918 23.368 0)
+			(at 244.348 22.098 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -24466,7 +24915,7 @@
 			)
 		)
 		(property "Value" ""
-			(at 212.09 25.4 0)
+			(at 223.52 24.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24477,7 +24926,7 @@
 			)
 		)
 		(property "Footprint" "pcb:MainStackConnector"
-			(at 212.09 25.4 0)
+			(at 223.52 24.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24488,7 +24937,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 212.09 25.4 0)
+			(at 223.52 24.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24499,7 +24948,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 212.09 25.4 0)
+			(at 223.52 24.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24735,8 +25184,18 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c198d48a-61c2-4276-a474-1df2bc21153e")
-		(property "Reference" "TP15"
-			(at 166.37 147.3199 90)
+		(property "Reference" "TP5"
+			(at 162.6 146.33 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.9 0.9)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 166.116 147.32 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -24744,17 +25203,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-			)
-		)
-		(property "Value" "TestPoint"
-			(at 164.592 144.78 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_Keystone_5019_Miniature"
@@ -24796,7 +25244,7 @@
 		(instances
 			(project "DeckPower"
 				(path "/a63101c2-33fd-4fde-b0aa-80ff4ff71b25"
-					(reference "TP15")
+					(reference "TP5")
 					(unit 1)
 				)
 			)
@@ -24804,7 +25252,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 256.54 71.12 270)
+		(at 267.97 107.95 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -24814,7 +25262,7 @@
 		(dnp no)
 		(uuid "c80fe139-aa91-4133-8386-a3a61e280e20")
 		(property "Reference" "#PWR0941"
-			(at 256.54 71.12 0)
+			(at 267.97 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24825,7 +25273,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 260.74 71.12 90)
+			(at 272.17 107.95 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -24835,7 +25283,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 256.54 71.12 0)
+			(at 267.97 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24846,7 +25294,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 256.54 71.12 0)
+			(at 267.97 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24857,7 +25305,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \\\"+5V\\\""
-			(at 256.54 71.12 0)
+			(at 267.97 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24891,7 +25339,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c8402c8a-5139-4879-a265-828fd06d2599")
-		(property "Reference" "Q6"
+		(property "Reference" "Q2"
 			(at 72.39 105.4099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24958,7 +25406,7 @@
 		(instances
 			(project "DeckPower"
 				(path "/a63101c2-33fd-4fde-b0aa-80ff4ff71b25"
-					(reference "Q6")
+					(reference "Q2")
 					(unit 1)
 				)
 			)
@@ -25053,7 +25501,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cb88e41b-db44-458b-8bfc-e614d4aee2a7")
-		(property "Reference" "R72"
+		(property "Reference" "R9"
 			(at 110.49 86.3599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25117,7 +25565,7 @@
 		(instances
 			(project "DeckPower"
 				(path "/a63101c2-33fd-4fde-b0aa-80ff4ff71b25"
-					(reference "R72")
+					(reference "R9")
 					(unit 1)
 				)
 			)
@@ -25212,7 +25660,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cdebd075-75a0-49d0-8a5c-0b6d429f7c6a")
-		(property "Reference" "D12"
+		(property "Reference" "D1"
 			(at 72.39 46.0374 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25287,7 +25735,7 @@
 		(instances
 			(project "DeckPower"
 				(path "/a63101c2-33fd-4fde-b0aa-80ff4ff71b25"
-					(reference "D12")
+					(reference "D1")
 					(unit 1)
 				)
 			)
@@ -25531,7 +25979,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 209.55 55.88 90)
+		(at 220.98 54.61 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -25542,7 +25990,7 @@
 		(fields_autoplaced yes)
 		(uuid "d657593f-cefc-4b9f-a1bf-3a76039b5b4e")
 		(property "Reference" "#PWR034"
-			(at 213.36 55.88 0)
+			(at 224.79 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25553,7 +26001,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 205.74 55.8799 90)
+			(at 217.17 54.6099 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25564,7 +26012,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 209.55 55.88 0)
+			(at 220.98 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25575,7 +26023,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 209.55 55.88 0)
+			(at 220.98 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25586,7 +26034,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 209.55 55.88 0)
+			(at 220.98 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25620,7 +26068,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d76b543e-4aa1-4fd3-b0b4-46a3ded8d1bf")
-		(property "Reference" "R55"
+		(property "Reference" "R6"
 			(at 86.36 149.8599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25684,7 +26132,7 @@
 		(instances
 			(project "DeckPower"
 				(path "/a63101c2-33fd-4fde-b0aa-80ff4ff71b25"
-					(reference "R55")
+					(reference "R6")
 					(unit 1)
 				)
 			)
@@ -25702,7 +26150,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d88227d4-5d0d-40b8-8cf6-75a43a7ba84d")
-		(property "Reference" "Q7"
+		(property "Reference" "Q3"
 			(at 87.63 167.6399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25769,7 +26217,7 @@
 		(instances
 			(project "DeckPower"
 				(path "/a63101c2-33fd-4fde-b0aa-80ff4ff71b25"
-					(reference "Q7")
+					(reference "Q3")
 					(unit 1)
 				)
 			)
@@ -26010,83 +26458,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 161.29 165.1 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "e138f415-4b75-456c-b912-c2c30d74d02c")
-		(property "Reference" "TP27"
-			(at 168.91 165.1 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "TestPoint"
-			(at 168.2877 166.0525 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Keystone_5019_Miniature"
-			(at 161.29 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 161.29 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 161.29 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d611afa9-a508-405d-8bb4-25420595ea92")
-		)
-		(instances
-			(project "DeckPower"
-				(path "/a63101c2-33fd-4fde-b0aa-80ff4ff71b25"
-					(reference "TP27")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R_Small")
 		(at 125.73 34.29 0)
 		(unit 1)
@@ -26098,7 +26469,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e45aeae0-a50a-420c-acc5-5692c7105e84")
-		(property "Reference" "R71"
+		(property "Reference" "R11"
 			(at 128.27 33.0199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26162,7 +26533,7 @@
 		(instances
 			(project "DeckPower"
 				(path "/a63101c2-33fd-4fde-b0aa-80ff4ff71b25"
-					(reference "R71")
+					(reference "R11")
 					(unit 1)
 				)
 			)
@@ -26170,7 +26541,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 256.54 78.74 270)
+		(at 267.97 113.03 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -26180,7 +26551,7 @@
 		(dnp no)
 		(uuid "e4d77204-36c8-480c-9536-5c37457fc137")
 		(property "Reference" "#PWR0955"
-			(at 256.54 78.74 0)
+			(at 267.97 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26191,7 +26562,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 260.74 78.74 90)
+			(at 272.17 113.03 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26201,7 +26572,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 256.54 78.74 0)
+			(at 267.97 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26212,7 +26583,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 256.54 78.74 0)
+			(at 267.97 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26223,7 +26594,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \\\"+5V\\\""
-			(at 256.54 78.74 0)
+			(at 267.97 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26345,7 +26716,7 @@
 				)
 			)
 		)
-		(property "Value" "+GSE-1"
+		(property "Value" "+GSE-2"
 			(at 107.95 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26480,7 +26851,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 209.55 45.72 90)
+		(at 220.98 44.45 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -26491,7 +26862,7 @@
 		(fields_autoplaced yes)
 		(uuid "e92479d2-f195-40eb-be82-b92aac16d32f")
 		(property "Reference" "#PWR032"
-			(at 213.36 45.72 0)
+			(at 224.79 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26502,7 +26873,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 205.74 45.7199 90)
+			(at 217.17 44.4499 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26513,7 +26884,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 209.55 45.72 0)
+			(at 220.98 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26524,7 +26895,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 209.55 45.72 0)
+			(at 220.98 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26535,7 +26906,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 209.55 45.72 0)
+			(at 220.98 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26559,7 +26930,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 209.55 88.9 270)
+		(at 220.98 87.63 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -26569,7 +26940,7 @@
 		(dnp no)
 		(uuid "ea074719-b37d-4e1c-977e-3fd260a692b3")
 		(property "Reference" "#PWR039"
-			(at 203.2 88.9 0)
+			(at 214.63 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26580,7 +26951,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 204.47 88.9 0)
+			(at 215.9 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26591,7 +26962,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 209.55 88.9 0)
+			(at 220.98 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26602,7 +26973,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 209.55 88.9 0)
+			(at 220.98 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26613,7 +26984,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 209.55 88.9 0)
+			(at 220.98 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26637,7 +27008,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 256.54 81.28 270)
+		(at 267.97 115.57 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -26647,7 +27018,7 @@
 		(dnp no)
 		(uuid "edfee8cd-f3de-4a3d-a843-e687a848f998")
 		(property "Reference" "#PWR0956"
-			(at 256.54 81.28 0)
+			(at 267.97 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26658,7 +27029,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 260.74 81.28 90)
+			(at 272.17 115.57 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26668,7 +27039,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 256.54 81.28 0)
+			(at 267.97 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26679,7 +27050,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 256.54 81.28 0)
+			(at 267.97 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26690,7 +27061,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \\\"+5V\\\""
-			(at 256.54 81.28 0)
+			(at 267.97 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26724,7 +27095,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "eefdc32a-4209-47ae-986b-844681c7d681")
-		(property "Reference" "R78"
+		(property "Reference" "R15"
 			(at 177.8 40.6399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26788,7 +27159,7 @@
 		(instances
 			(project "DeckPower"
 				(path "/a63101c2-33fd-4fde-b0aa-80ff4ff71b25"
-					(reference "R78")
+					(reference "R15")
 					(unit 1)
 				)
 			)
@@ -26806,7 +27177,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f051089d-7492-4e87-b492-c3ced236996a")
-		(property "Reference" "R56"
+		(property "Reference" "R8"
 			(at 110.49 50.7999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26870,7 +27241,7 @@
 		(instances
 			(project "DeckPower"
 				(path "/a63101c2-33fd-4fde-b0aa-80ff4ff71b25"
-					(reference "R56")
+					(reference "R8")
 					(unit 1)
 				)
 			)
@@ -26966,7 +27337,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f4ec41db-33ea-42f6-822e-7a32a73b6406")
-		(property "Reference" "R11"
+		(property "Reference" "R3"
 			(at 76.2 149.8599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27030,7 +27401,7 @@
 		(instances
 			(project "DeckPower"
 				(path "/a63101c2-33fd-4fde-b0aa-80ff4ff71b25"
-					(reference "R11")
+					(reference "R3")
 					(unit 1)
 				)
 			)
@@ -27128,8 +27499,18 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f5b49842-78c4-40ff-a1bb-799cdcd2e6e9")
-		(property "Reference" "TP17"
-			(at 166.37 157.4799 90)
+		(property "Reference" "TP9"
+			(at 162.6 156.49 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.9 0.9)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 166.116 157.48 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -27137,17 +27518,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-			)
-		)
-		(property "Value" "TestPoint"
-			(at 164.592 154.94 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_Keystone_5019_Miniature"
@@ -27189,7 +27559,7 @@
 		(instances
 			(project "DeckPower"
 				(path "/a63101c2-33fd-4fde-b0aa-80ff4ff71b25"
-					(reference "TP17")
+					(reference "TP9")
 					(unit 1)
 				)
 			)
@@ -27218,7 +27588,7 @@
 				)
 			)
 		)
-		(property "Value" "+GSE-1"
+		(property "Value" "+GSE-2"
 			(at 114.3 138.4299 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27270,51 +27640,6 @@
 				(path "/a63101c2-33fd-4fde-b0aa-80ff4ff71b25"
 					(reference "#PWR093")
 					(unit 1)
-				)
-			)
-		)
-	)
-	(sheet
-		(at 238.76 135.89)
-		(size 34.29 22.86)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "0451bfcf-eb71-4dbf-8e74-c68c364f3379")
-		(property "Sheetname" "Nitinol Release Driver"
-			(at 238.76 135.1784 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "NitinolReleaseDriver.kicad_sch"
-			(at 238.76 159.3346 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(instances
-			(project "DeckPower"
-				(path "/a63101c2-33fd-4fde-b0aa-80ff4ff71b25"
-					(page "7")
 				)
 			)
 		)
@@ -27377,8 +27702,8 @@
 				(justify right)
 			)
 		)
-		(pin "PG" input
-			(at 68.58 168.91 0)
+		(pin "nFLT" input
+			(at 68.58 157.48 0)
 			(uuid "a91db043-2afc-43ee-9468-2e5d7febc5b6")
 			(effects
 				(font
@@ -27473,7 +27798,7 @@
 	)
 	(sheet
 		(at 180.34 135.89)
-		(size 25.4 22.86)
+		(size 44.45 22.86)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -27594,8 +27919,8 @@
 		)
 	)
 	(sheet
-		(at 209.55 135.89)
-		(size 25.4 22.86)
+		(at 227.33 135.89)
+		(size 50.8 22.86)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -27610,7 +27935,7 @@
 		)
 		(uuid "f8b60344-a278-4411-8375-77f0323269eb")
 		(property "Sheetname" "ServoDriver"
-			(at 209.55 135.1784 0)
+			(at 227.33 135.1784 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -27621,7 +27946,7 @@
 			)
 		)
 		(property "Sheetfile" "ServoDriver.kicad_sch"
-			(at 209.55 159.3346 0)
+			(at 227.33 159.3346 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

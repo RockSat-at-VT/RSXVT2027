@@ -1625,7 +1625,7 @@
 		)
 		(uuid "b9e5ab7e-6e11-4e27-ab30-4f33ab1db4cb")
 	)
-	(text "301kHz switching (RT 412k)\n22uH inductor; 0.51A ripple @ 34V\n8.0kHz crossover\nphase margin is 82 degrees (51 min if bulk cap C224 is lost)\nchecked using WEBENCH\nWEBENCH efficiency: 82.5% @ 34V, 84.2% @ 22V\nDatasheet: TI SLVSAA6B Rev B"
+	(text "301kHz switching (RT 412k)\n22uH inductor; 0.51A ripple @ 34V\n8.0kHz crossover\nphase margin is 82 degrees (51 min if bulk cap C109 is lost)\nchecked using WEBENCH\nWEBENCH efficiency: 82.5% @ 34V, 84.2% @ 22V\nDatasheet: TI SLVSAA6B Rev B"
 		(exclude_from_sim no)
 		(at 39.624 49.476 0)
 		(effects
@@ -1684,6 +1684,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4bd085fa-f3c8-4ef4-a5cf-311ef2c5cf7d")
+	)
+	(junction
+		(at 229.87 83.82)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5e389e14-d1c9-4afb-80e7-04251b603c6a")
 	)
 	(junction
 		(at 210.82 83.82)
@@ -1879,7 +1885,7 @@
 	)
 	(wire
 		(pts
-			(xy 220.98 83.82) (xy 227.33 83.82)
+			(xy 220.98 83.82) (xy 229.87 83.82)
 		)
 		(stroke
 			(width 0)
@@ -1909,6 +1915,16 @@
 	)
 	(wire
 		(pts
+			(xy 229.87 83.82) (xy 229.87 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3b8461e6-4907-46b2-a463-ddc643d6f400")
+	)
+	(wire
+		(pts
 			(xy 210.82 91.44) (xy 210.82 90.17)
 		)
 		(stroke
@@ -1916,6 +1932,16 @@
 			(type default)
 		)
 		(uuid "3d80bc6f-ba27-4945-9689-bd309f665dd6")
+	)
+	(wire
+		(pts
+			(xy 229.87 83.82) (xy 232.41 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "457374c1-6676-4f38-a462-35a3dcff50a6")
 	)
 	(wire
 		(pts
@@ -1956,6 +1982,16 @@
 			(type default)
 		)
 		(uuid "7a6d38d4-9eb0-4dde-adc4-e69293f95b68")
+	)
+	(wire
+		(pts
+			(xy 229.87 90.17) (xy 229.87 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7b32249d-4fe1-4c27-b11c-bcd5fa617d88")
 	)
 	(wire
 		(pts
@@ -24332,7 +24368,7 @@
 	)
 	(hierarchical_label "3v3 OUT"
 		(shape input)
-		(at 227.33 83.82 0)
+		(at 232.41 83.82 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -24430,7 +24466,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0a60c328-b8c6-456b-b950-27b5feecbd18")
-		(property "Reference" "R98"
+		(property "Reference" "R103"
 			(at 121.92 99.0599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24549,7 +24585,143 @@
 		(instances
 			(project "DeckPower"
 				(path "/a63101c2-33fd-4fde-b0aa-80ff4ff71b25/a9558ac8-3187-4c4c-b487-f1bc9f8eba78"
-					(reference "R98")
+					(reference "R103")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 229.87 87.63 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "18da2354-56a2-469f-9028-32c7c189be6f")
+		(property "Reference" "C110"
+			(at 227.33 82.55 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "22u 25V"
+			(at 226.06 89.916 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
+			(at 229.87 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 229.87 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 229.87 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM32ER71E226ME15L"
+			(at 229.87 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 229.87 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor" "Mouser"
+			(at 229.87 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor P/N" "81-GRM32ER71E226ME5L"
+			(at 229.87 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor link" "https://www.mouser.com/en/ProductDetail/Murata-Electronics/GRM32ER71E226ME15L?qs=YdfiU6IJg98WGjVSjKXg5Q%3D%3D"
+			(at 229.87 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "2e3d952f-85cc-4542-adc3-ebd5043b0330")
+		)
+		(pin "1"
+			(uuid "b0098cd9-1490-492d-8fe4-9cd38fa78ac7")
+		)
+		(instances
+			(project "DeckPower"
+				(path "/a63101c2-33fd-4fde-b0aa-80ff4ff71b25/a9558ac8-3187-4c4c-b487-f1bc9f8eba78"
+					(reference "C110")
 					(unit 1)
 				)
 			)
@@ -24567,7 +24739,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1eff8eac-c8cc-4b9a-ab75-f4aa299dbfce")
-		(property "Reference" "R96"
+		(property "Reference" "R101"
 			(at 88.9 88.8999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24686,7 +24858,7 @@
 		(instances
 			(project "DeckPower"
 				(path "/a63101c2-33fd-4fde-b0aa-80ff4ff71b25/a9558ac8-3187-4c4c-b487-f1bc9f8eba78"
-					(reference "R96")
+					(reference "R101")
 					(unit 1)
 				)
 			)
@@ -24780,7 +24952,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "28e799d0-9387-44ed-8527-434bd109d281")
-		(property "Reference" "C89"
+		(property "Reference" "C102"
 			(at 75.438 77.216 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24899,7 +25071,7 @@
 		(instances
 			(project "DeckPower"
 				(path "/a63101c2-33fd-4fde-b0aa-80ff4ff71b25/a9558ac8-3187-4c4c-b487-f1bc9f8eba78"
-					(reference "C89")
+					(reference "C102")
 					(unit 1)
 				)
 			)
@@ -24917,7 +25089,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "29b45d9b-5898-4000-a330-58b4a6832d91")
-		(property "Reference" "C91"
+		(property "Reference" "C104"
 			(at 121.92 104.1399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25036,7 +25208,7 @@
 		(instances
 			(project "DeckPower"
 				(path "/a63101c2-33fd-4fde-b0aa-80ff4ff71b25/a9558ac8-3187-4c4c-b487-f1bc9f8eba78"
-					(reference "C91")
+					(reference "C104")
 					(unit 1)
 				)
 			)
@@ -25130,7 +25302,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "429335b9-25a2-4c12-a213-5dc3f2de0a33")
-		(property "Reference" "C94"
+		(property "Reference" "C108"
 			(at 208.788 82.296 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25249,7 +25421,7 @@
 		(instances
 			(project "DeckPower"
 				(path "/a63101c2-33fd-4fde-b0aa-80ff4ff71b25/a9558ac8-3187-4c4c-b487-f1bc9f8eba78"
-					(reference "C94")
+					(reference "C108")
 					(unit 1)
 				)
 			)
@@ -25267,7 +25439,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "44dfb65c-be29-4684-b924-487a2d819c39")
-		(property "Reference" "C90"
+		(property "Reference" "C103"
 			(at 99.06 100.3299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25386,7 +25558,7 @@
 		(instances
 			(project "DeckPower"
 				(path "/a63101c2-33fd-4fde-b0aa-80ff4ff71b25/a9558ac8-3187-4c4c-b487-f1bc9f8eba78"
-					(reference "C90")
+					(reference "C103")
 					(unit 1)
 				)
 			)
@@ -25403,7 +25575,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "50448bde-f358-4a15-b29c-0489f383ba42")
-		(property "Reference" "L6"
+		(property "Reference" "L100"
 			(at 193.04 81.28 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25520,7 +25692,7 @@
 		(instances
 			(project "DeckPower"
 				(path "/a63101c2-33fd-4fde-b0aa-80ff4ff71b25/a9558ac8-3187-4c4c-b487-f1bc9f8eba78"
-					(reference "L6")
+					(reference "L100")
 					(unit 1)
 				)
 			)
@@ -25538,7 +25710,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "51f9cab5-c502-4595-9b31-16ba3a680298")
-		(property "Reference" "U18"
+		(property "Reference" "U100"
 			(at 142.24 71.12 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25682,7 +25854,85 @@
 		(instances
 			(project "DeckPower"
 				(path "/a63101c2-33fd-4fde-b0aa-80ff4ff71b25/a9558ac8-3187-4c4c-b487-f1bc9f8eba78"
-					(reference "U18")
+					(reference "U100")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 229.87 91.44 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "63b1d76f-238d-4c9b-b5cf-ccba322a1d7a")
+		(property "Reference" "#PWR0972"
+			(at 229.87 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 229.87 95.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 229.87 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 229.87 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \\\"GND\\\" , ground"
+			(at 229.87 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "43f60aef-18d9-46bd-9711-0aabdc374e1b")
+		)
+		(instances
+			(project "DeckPower"
+				(path "/a63101c2-33fd-4fde-b0aa-80ff4ff71b25/a9558ac8-3187-4c4c-b487-f1bc9f8eba78"
+					(reference "#PWR0972")
 					(unit 1)
 				)
 			)
@@ -25700,7 +25950,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "63f9ce1b-c03c-411e-ae4d-58135a76d58f")
-		(property "Reference" "R97"
+		(property "Reference" "R102"
 			(at 110.49 100.3299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25819,7 +26069,7 @@
 		(instances
 			(project "DeckPower"
 				(path "/a63101c2-33fd-4fde-b0aa-80ff4ff71b25/a9558ac8-3187-4c4c-b487-f1bc9f8eba78"
-					(reference "R97")
+					(reference "R102")
 					(unit 1)
 				)
 			)
@@ -26067,7 +26317,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "76bfc0ae-3eca-47bb-9d82-988f9a8caa56")
-		(property "Reference" "C218"
+		(property "Reference" "C105"
 			(at 131.445 104.14 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26186,7 +26436,7 @@
 		(instances
 			(project "DeckPower"
 				(path "/a63101c2-33fd-4fde-b0aa-80ff4ff71b25/a9558ac8-3187-4c4c-b487-f1bc9f8eba78"
-					(reference "C218")
+					(reference "C105")
 					(unit 1)
 				)
 			)
@@ -26198,12 +26448,12 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7c61272e-a5b6-4940-9f67-082cec1f9c8a")
-		(property "Reference" "TP24"
+		(property "Reference" "TP100"
 			(at 153.416 93.472 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26214,18 +26464,18 @@
 				(justify left)
 			)
 		)
-		(property "Value" "TestPoint"
-			(at 162.8292 100.203 0)
-			(hide yes)
+		(property "Value" "3V3 PG"
+			(at 153.416 90.932 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.524 1.524)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Keystone_5019_Miniature"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
 			(at 154.94 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -26258,7 +26508,7 @@
 				)
 			)
 		)
-		(property "MPN" "5019"
+		(property "MPN" ""
 			(at 154.94 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -26269,7 +26519,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Keystone Electronics"
+		(property "Manufacturer" ""
 			(at 154.94 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -26280,7 +26530,7 @@
 				)
 			)
 		)
-		(property "Distributor" "Newark"
+		(property "Distributor" ""
 			(at 154.94 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -26291,7 +26541,7 @@
 				)
 			)
 		)
-		(property "Distributor P/N" "59Y8500"
+		(property "Distributor P/N" ""
 			(at 154.94 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -26319,7 +26569,7 @@
 		(instances
 			(project "DeckPower"
 				(path "/a63101c2-33fd-4fde-b0aa-80ff4ff71b25/a9558ac8-3187-4c4c-b487-f1bc9f8eba78"
-					(reference "TP24")
+					(reference "TP100")
 					(unit 1)
 				)
 			)
@@ -26413,7 +26663,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "818389d9-c649-42c3-beb0-fecb92dc6fee")
-		(property "Reference" "C224"
+		(property "Reference" "C109"
 			(at 218.44 82.296 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26532,7 +26782,7 @@
 		(instances
 			(project "DeckPower"
 				(path "/a63101c2-33fd-4fde-b0aa-80ff4ff71b25/a9558ac8-3187-4c4c-b487-f1bc9f8eba78"
-					(reference "C224")
+					(reference "C109")
 					(unit 1)
 				)
 			)
@@ -26549,7 +26799,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "864a0455-c0c6-4608-b8e1-65714c312191")
-		(property "Reference" "C88"
+		(property "Reference" "C101"
 			(at 64.008 77.216 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26668,7 +26918,7 @@
 		(instances
 			(project "DeckPower"
 				(path "/a63101c2-33fd-4fde-b0aa-80ff4ff71b25/a9558ac8-3187-4c4c-b487-f1bc9f8eba78"
-					(reference "C88")
+					(reference "C101")
 					(unit 1)
 				)
 			)
@@ -26686,7 +26936,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "87cd4772-a753-4eb0-91de-c12d574437c0")
-		(property "Reference" "C92"
+		(property "Reference" "C106"
 			(at 168.91 72.39 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26803,7 +27053,7 @@
 		(instances
 			(project "DeckPower"
 				(path "/a63101c2-33fd-4fde-b0aa-80ff4ff71b25/a9558ac8-3187-4c4c-b487-f1bc9f8eba78"
-					(reference "C92")
+					(reference "C106")
 					(unit 1)
 				)
 			)
@@ -26821,7 +27071,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8e475748-12d2-45bf-8579-96bf4de5800c")
-		(property "Reference" "R100"
+		(property "Reference" "R105"
 			(at 182.88 102.8699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26940,7 +27190,7 @@
 		(instances
 			(project "DeckPower"
 				(path "/a63101c2-33fd-4fde-b0aa-80ff4ff71b25/a9558ac8-3187-4c4c-b487-f1bc9f8eba78"
-					(reference "R100")
+					(reference "R105")
 					(unit 1)
 				)
 			)
@@ -26958,7 +27208,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "921c9c0a-5bb8-4f73-8bfa-c36c57a97608")
-		(property "Reference" "R101"
+		(property "Reference" "R106"
 			(at 182.88 111.7599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27077,7 +27327,7 @@
 		(instances
 			(project "DeckPower"
 				(path "/a63101c2-33fd-4fde-b0aa-80ff4ff71b25/a9558ac8-3187-4c4c-b487-f1bc9f8eba78"
-					(reference "R101")
+					(reference "R106")
 					(unit 1)
 				)
 			)
@@ -27325,7 +27575,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c753c338-8a26-4917-b8f6-3c0775588e18")
-		(property "Reference" "R99"
+		(property "Reference" "R104"
 			(at 150.114 101.6 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27444,7 +27694,7 @@
 		(instances
 			(project "DeckPower"
 				(path "/a63101c2-33fd-4fde-b0aa-80ff4ff71b25/a9558ac8-3187-4c4c-b487-f1bc9f8eba78"
-					(reference "R99")
+					(reference "R104")
 					(unit 1)
 				)
 			)
@@ -27459,9 +27709,9 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
+		(dnp no)
 		(uuid "daf6199d-bbc7-458b-aab9-974cc7cef10a")
-		(property "Reference" "C217"
+		(property "Reference" "C100"
 			(at 52.07 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27580,7 +27830,7 @@
 		(instances
 			(project "DeckPower"
 				(path "/a63101c2-33fd-4fde-b0aa-80ff4ff71b25/a9558ac8-3187-4c4c-b487-f1bc9f8eba78"
-					(reference "C217")
+					(reference "C100")
 					(unit 1)
 				)
 			)
@@ -27751,7 +28001,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e79f2f93-b45a-4118-b7e1-9da69d40261a")
-		(property "Reference" "C93"
+		(property "Reference" "C107"
 			(at 200.152 82.296 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27870,7 +28120,7 @@
 		(instances
 			(project "DeckPower"
 				(path "/a63101c2-33fd-4fde-b0aa-80ff4ff71b25/a9558ac8-3187-4c4c-b487-f1bc9f8eba78"
-					(reference "C93")
+					(reference "C107")
 					(unit 1)
 				)
 			)
@@ -27964,7 +28214,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "efbf4f48-179e-409f-806d-9e3ddc01252f")
-		(property "Reference" "R95"
+		(property "Reference" "R100"
 			(at 85.598 81.534 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27972,7 +28222,7 @@
 				(font
 					(size 1.016 1.016)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Value" "510k"
@@ -28083,7 +28333,7 @@
 		(instances
 			(project "DeckPower"
 				(path "/a63101c2-33fd-4fde-b0aa-80ff4ff71b25/a9558ac8-3187-4c4c-b487-f1bc9f8eba78"
-					(reference "R95")
+					(reference "R100")
 					(unit 1)
 				)
 			)
@@ -28177,7 +28427,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fe78e366-9367-4bc8-b7dc-23400fc7edf2")
-		(property "Reference" "D21"
+		(property "Reference" "D100"
 			(at 179.832 82.296 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28296,7 +28546,7 @@
 		(instances
 			(project "DeckPower"
 				(path "/a63101c2-33fd-4fde-b0aa-80ff4ff71b25/a9558ac8-3187-4c4c-b487-f1bc9f8eba78"
-					(reference "D21")
+					(reference "D100")
 					(unit 1)
 				)
 			)

@@ -867,8 +867,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "167e2b94-9100-4281-8895-878e5e51f1f6")
-		(property "Reference" "J202"
-			(at 179.832 94.742 0)
+		(property "Reference" "J500"
+			(at 179.832 95.25 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -879,7 +879,7 @@
 			)
 		)
 		(property "Value" "LIMIT SWITCH"
-			(at 179.07 98.044 0)
+			(at 178.308 97.536 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -922,6 +922,17 @@
 				)
 			)
 		)
+		(property "Label" "LIMIT SW"
+			(at 179.832 92.71 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 		(pin "1"
 			(uuid "5d16b3f4-edf6-42ec-965d-e65dfe09ccd9")
 		)
@@ -931,7 +942,7 @@
 		(instances
 			(project "DeckPower"
 				(path "/a63101c2-33fd-4fde-b0aa-80ff4ff71b25/b934045d-ee84-4ef9-a279-2013a86e3357"
-					(reference "J202")
+					(reference "J500")
 					(unit 1)
 				)
 			)
@@ -1102,7 +1113,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e225acd2-1af9-47f2-b3d2-55854545beda")
-		(property "Reference" "R215"
+		(property "Reference" "R500"
 			(at 138.43 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1166,7 +1177,7 @@
 		(instances
 			(project "DeckPower"
 				(path "/a63101c2-33fd-4fde-b0aa-80ff4ff71b25/b934045d-ee84-4ef9-a279-2013a86e3357"
-					(reference "R215")
+					(reference "R500")
 					(unit 1)
 				)
 			)
@@ -1183,7 +1194,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e6af0b4a-87a9-455e-bd98-c801be6ea195")
-		(property "Reference" "C211"
+		(property "Reference" "C500"
 			(at 153.67 99.06 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1247,7 +1258,7 @@
 		(instances
 			(project "DeckPower"
 				(path "/a63101c2-33fd-4fde-b0aa-80ff4ff71b25/b934045d-ee84-4ef9-a279-2013a86e3357"
-					(reference "C211")
+					(reference "C500")
 					(unit 1)
 				)
 			)
